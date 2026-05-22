@@ -1,0 +1,91 @@
+﻿Product ID,SKU,Product Name,Category,Subcategory,Brand,Seller,Launch Date,List Price,Standard Cost,Rating Target,Inventory Units
+P0001,HOM-COO-0001,UrbanNest Cookware Lite,Home & Kitchen,Cookware,UrbanNest,Urban Trade Co,2023-06-28,679,436.19,4.2,2443
+P0002,ELE-MOB-0002,NovaGear Mobiles Lite,Electronics,Mobiles,NovaGear,Direct Brand Store,2026-01-21,11439,6036.6,3.9,1743
+P0003,BOO-FIC-0003,PageTurner Fiction Classic,Books,Fiction,PageTurner,Metro Seller Hub,2023-07-29,219,116.44,4.1,404
+P0004,TOY-OUT-0004,ToyNest Outdoor Play Max,Toys,Outdoor Play,ToyNest,QuickKart India,2023-06-11,3409,2075.04,4.0,2286
+P0005,TOY-PUZ-0005,KiddoWorks Puzzles Classic,Toys,Puzzles,KiddoWorks,Appario Digital,2025-01-28,469,319.01,3.9,1480
+P0006,BOO-FIC-0006,KidStory Fiction Classic,Books,Fiction,KidStory,QuickKart India,2024-07-06,99,51.4,3.9,2306
+P0007,TOY-STE-0007,KiddoWorks STEM Toys Pro,Toys,STEM Toys,KiddoWorks,Urban Trade Co,2024-10-06,1359,673.91,4.4,895
+P0008,GRO-HOU-0008,DailyBite Household Max,Grocery,Household,DailyBite,Urban Trade Co,2025-03-28,639,372.42,3.9,1507
+P0009,FAS-BAG-0009,TrendLoop Bags Pro,Fashion,Bags,TrendLoop,Urban Trade Co,2023-05-11,629,404.65,4.1,1601
+P0010,SPO-TEA-0010,TrailMax Team Sports Essentials,Sports,Team Sports,TrailMax,Metro Seller Hub,2024-11-27,5559,3384.72,4.0,481
+P0011,FAS-WAT-0011,StyleStreet Watches Classic,Fashion,Watches,StyleStreet,Appario Digital,2025-11-05,2419,1451.74,4.7,460
+P0012,BOO-CHI-0012,KidStory Children Lite,Books,Children,KidStory,Cloud Retail,2024-10-25,339,205.87,3.7,2026
+P0013,TOY-OUT-0013,KiddoWorks Outdoor Play Pro,Toys,Outdoor Play,KiddoWorks,Direct Brand Store,2025-09-22,269,134.2,4.8,308
+P0014,AUT-CAR-0014,CarShine Car Care Classic,Automotive,Car Care,CarShine,Urban Trade Co,2025-05-16,1519,825.75,4.7,892
+P0015,BEA-MAK-0015,VelvetCare Makeup Classic,Beauty,Makeup,VelvetCare,Cloud Retail,2024-05-22,1129,682.16,3.8,945
+P0016,ELE-SMA-0016,Voltix Smart Home Lite,Electronics,Smart Home,Voltix,Cloud Retail,2024-04-13,12919,8395.82,4.7,301
+P0017,TOY-STE-0017,ToyNest STEM Toys Lite,Toys,STEM Toys,ToyNest,Direct Brand Store,2026-03-15,349,212.69,4.2,2385
+P0018,SPO-YOG-0018,ActivePro Yoga Pro,Sports,Yoga,ActivePro,QuickKart India,2023-04-21,719,418.21,3.8,428
+P0019,TOY-STE-0019,KiddoWorks STEM Toys Lite,Toys,STEM Toys,KiddoWorks,Metro Seller Hub,2025-08-05,289,167.98,4.7,1048
+P0020,HOM-STO-0020,CasaPro Storage Pro,Home & Kitchen,Storage,CasaPro,QuickKart India,2023-05-01,1229,652.97,4.1,699
+P0021,GRO-PAC-0021,SnackVilla Packaged Food Max,Grocery,Packaged Food,SnackVilla,Urban Trade Co,2025-09-23,69,49.6,3.9,659
+P0022,BEA-SKI-0022,BloomBelle Skincare Classic,Beauty,Skincare,BloomBelle,Urban Trade Co,2025-09-03,979,483.35,4.7,2084
+P0023,AUT-CAR-0023,MotoMax Car Care Essentials,Automotive,Car Care,MotoMax,Direct Brand Store,2024-04-26,769,478.94,3.8,1678
+P0024,BEA-PER-0024,BloomBelle Personal Care Pro,Beauty,Personal Care,BloomBelle,Urban Trade Co,2024-10-09,1039,644.26,3.9,1093
+P0025,TOY-BOA-0025,FunSpark Board Games Plus,Toys,Board Games,FunSpark,Cloud Retail,2023-01-20,199,117.36,4.4,1902
+P0026,HOM-COO-0026,CasaPro Cookware Lite,Home & Kitchen,Cookware,CasaPro,Cloud Retail,2024-05-15,3189,1797.84,4.0,1538
+P0027,SPO-TEA-0027,TrailMax Team Sports Essentials,Sports,Team Sports,TrailMax,Direct Brand Store,2023-08-01,2299,1409.53,4.0,575
+P0028,HOM-APP-0028,CookMate Appliances Max,Home & Kitchen,Appliances,CookMate,Direct Brand Store,2024-06-24,2109,1185.87,4.2,2095
+P0029,ELE-MOB-0029,PixelNest Mobiles Max,Electronics,Mobiles,PixelNest,Metro Seller Hub,2023-11-27,4179,2137.13,4.3,1834
+P0030,GRO-PET-0030,FreshKart Pet Supplies Pro,Grocery,Pet Supplies,FreshKart,Urban Trade Co,2026-02-05,1859,1264.68,4.2,631
+P0031,ELE-AUD-0031,SoundMax Audio Pro,Electronics,Audio,SoundMax,Cloud Retail,2024-12-25,23699,12794.79,4.7,2318
+P0032,GRO-PET-0032,DailyBite Pet Supplies Lite,Grocery,Pet Supplies,DailyBite,Cloud Retail,2025-02-22,939,628.16,4.6,183
+P0033,BEA-HAI-0033,VelvetCare Haircare Max,Beauty,Haircare,VelvetCare,Cloud Retail,2024-01-31,189,101.04,4.1,1657
+P0034,HOM-HOM-0034,UrbanNest Home Decor Classic,Home & Kitchen,Home Decor,UrbanNest,Metro Seller Hub,2023-02-26,3299,2251.5,4.7,497
+P0035,BOO-BUS-0035,KidStory Business Max,Books,Business,KidStory,Urban Trade Co,2023-08-25,99,57.89,4.7,1602
+P0036,BEA-MAK-0036,GlowLabs Makeup Classic,Beauty,Makeup,GlowLabs,Direct Brand Store,2024-02-08,629,423.67,4.2,1516
+P0037,TOY-PUZ-0037,FunSpark Puzzles Classic,Toys,Puzzles,FunSpark,Metro Seller Hub,2025-04-16,3969,2191.19,4.1,1361
+P0038,BOO-CHI-0038,PageTurner Children Lite,Books,Children,PageTurner,Appario Digital,2026-03-11,99,63.61,4.1,1257
+P0039,ELE-AUD-0039,SoundMax Audio Lite,Electronics,Audio,SoundMax,QuickKart India,2025-06-23,8899,5669.81,4.4,1836
+P0040,AUT-HEL-0040,CarShine Helmets Classic,Automotive,Helmets,CarShine,Metro Seller Hub,2023-07-11,469,296.36,4.4,987
+P0041,BEA-HAI-0041,PureSkin Haircare Pro,Beauty,Haircare,PureSkin,Direct Brand Store,2026-03-24,1549,912.83,4.5,821
+P0042,GRO-HOU-0042,SnackVilla Household Lite,Grocery,Household,SnackVilla,Cloud Retail,2025-05-20,99,68.73,3.9,921
+P0043,AUT-HEL-0043,MotoMax Helmets Essentials,Automotive,Helmets,MotoMax,Urban Trade Co,2024-10-11,1189,761.22,4.4,1837
+P0044,AUT-HEL-0044,AutoGlow Helmets Plus,Automotive,Helmets,AutoGlow,Direct Brand Store,2024-07-21,1559,840.83,4.2,2160
+P0045,BEA-MAK-0045,VelvetCare Makeup Pro,Beauty,Makeup,VelvetCare,Urban Trade Co,2023-06-15,1149,644.13,3.9,591
+P0046,GRO-BEV-0046,DailyBite Beverages Pro,Grocery,Beverages,DailyBite,Cloud Retail,2024-02-28,419,247.97,4.1,1745
+P0047,ELE-SMA-0047,PixelNest Smart Home Plus,Electronics,Smart Home,PixelNest,QuickKart India,2026-01-07,3729,2464.25,4.6,2261
+P0048,BEA-FRA-0048,PureSkin Fragrance Max,Beauty,Fragrance,PureSkin,Direct Brand Store,2025-04-08,699,391.91,4.6,701
+P0049,FAS-BAG-0049,WalkWise Bags Pro,Fashion,Bags,WalkWise,Cloud Retail,2025-05-27,4919,3143.83,4.7,580
+P0050,FAS-MEN-0050,ModeCraft Men Clothing Plus,Fashion,Men Clothing,ModeCraft,QuickKart India,2024-07-23,719,403.36,4.0,1751
+P0051,HOM-STO-0051,HomeAura Storage Classic,Home & Kitchen,Storage,HomeAura,Direct Brand Store,2023-03-24,1689,1127.4,4.7,152
+P0052,BEA-SKI-0052,BloomBelle Skincare Lite,Beauty,Skincare,BloomBelle,Appario Digital,2025-08-10,369,187.25,4.5,1074
+P0053,FAS-BAG-0053,WalkWise Bags Classic,Fashion,Bags,WalkWise,Metro Seller Hub,2023-08-10,4819,2502.52,3.7,2395
+P0054,BOO-CHI-0054,MindPress Children Plus,Books,Children,MindPress,Direct Brand Store,2024-09-09,579,311.67,4.6,2484
+P0055,ELE-AUD-0055,Voltix Audio Plus,Electronics,Audio,Voltix,Cloud Retail,2025-05-10,14619,9289.06,3.8,2032
+P0056,TOY-SOF-0056,KiddoWorks Soft Toys Plus,Toys,Soft Toys,KiddoWorks,Urban Trade Co,2026-01-07,239,152.03,4.2,2005
+P0057,BOO-SEL-0057,PageTurner Self Help Pro,Books,Self Help,PageTurner,Urban Trade Co,2025-02-15,139,91.76,3.7,1402
+P0058,TOY-BOA-0058,PuzzlePie Board Games Lite,Toys,Board Games,PuzzlePie,Urban Trade Co,2024-07-19,489,267.54,3.7,2301
+P0059,BEA-SKI-0059,PureSkin Skincare Classic,Beauty,Skincare,PureSkin,QuickKart India,2025-10-02,559,300.56,4.6,1860
+P0060,HOM-HOM-0060,CookMate Home Decor Plus,Home & Kitchen,Home Decor,CookMate,QuickKart India,2026-02-07,4729,2929.96,4.1,2199
+P0061,AUT-TOO-0061,ToolPro Tools Classic,Automotive,Tools,ToolPro,Direct Brand Store,2024-01-30,1489,797.11,3.8,1317
+P0062,AUT-CAR-0062,CarShine Car Care Lite,Automotive,Car Care,CarShine,Urban Trade Co,2024-08-02,2659,1652.57,4.6,436
+P0063,BOO-BUS-0063,LearnWell Business Lite,Books,Business,LearnWell,Cloud Retail,2023-04-22,99,50.53,4.0,2291
+P0064,FAS-WAT-0064,StyleStreet Watches Pro,Fashion,Watches,StyleStreet,Appario Digital,2023-04-16,1409,825.27,4.7,1059
+P0065,SPO-FIT-0065,FitPulse Fitness Plus,Sports,Fitness,FitPulse,Appario Digital,2023-11-02,1969,1269.51,4.7,2330
+P0066,HOM-FUR-0066,HomeAura Furniture Essentials,Home & Kitchen,Furniture,HomeAura,Appario Digital,2025-12-06,8419,5638.86,4.2,1583
+P0067,SPO-CYC-0067,Sportiva Cycling Plus,Sports,Cycling,Sportiva,Direct Brand Store,2023-07-23,959,600.63,4.4,876
+P0068,BOO-FIC-0068,PageTurner Fiction Lite,Books,Fiction,PageTurner,Direct Brand Store,2024-08-02,319,170.84,3.8,1884
+P0069,BEA-MAK-0069,BloomBelle Makeup Classic,Beauty,Makeup,BloomBelle,Appario Digital,2023-11-02,1339,679.6,4.6,1113
+P0070,HOM-COO-0070,CookMate Cookware Max,Home & Kitchen,Cookware,CookMate,QuickKart India,2023-09-12,6959,4878.86,4.5,1944
+P0071,GRO-PAC-0071,PurePantry Packaged Food Essentials,Grocery,Packaged Food,PurePantry,QuickKart India,2024-10-22,499,244.29,4.0,2497
+P0072,HOM-FUR-0072,CasaPro Furniture Essentials,Home & Kitchen,Furniture,CasaPro,Appario Digital,2025-08-21,4459,2183.37,4.4,2150
+P0073,BOO-BUS-0073,KidStory Business Plus,Books,Business,KidStory,Metro Seller Hub,2025-04-16,389,195.24,4.1,1390
+P0074,HOM-FUR-0074,UrbanNest Furniture Plus,Home & Kitchen,Furniture,UrbanNest,Urban Trade Co,2023-03-17,4699,3321.47,3.8,1887
+P0075,BOO-SEL-0075,BrightLeaf Self Help Plus,Books,Self Help,BrightLeaf,Urban Trade Co,2025-10-17,249,150.5,4.5,1835
+P0076,BEA-MAK-0076,BloomBelle Makeup Lite,Beauty,Makeup,BloomBelle,Cloud Retail,2023-03-01,2329,1508.21,4.5,1005
+P0077,BOO-CHI-0077,BrightLeaf Children Essentials,Books,Children,BrightLeaf,Cloud Retail,2025-08-03,219,149.34,4.4,506
+P0078,FAS-WAT-0078,ModeCraft Watches Essentials,Fashion,Watches,ModeCraft,QuickKart India,2024-05-14,1919,1143.34,4.3,1895
+P0079,GRO-BEV-0079,PurePantry Beverages Essentials,Grocery,Beverages,PurePantry,QuickKart India,2024-11-27,769,382.0,4.0,2104
+P0080,ELE-AUD-0080,SoundMax Audio Essentials,Electronics,Audio,SoundMax,QuickKart India,2026-01-08,15989,10995.04,4.1,2008
+P0081,AUT-LIG-0081,RideSafe Lighting Plus,Automotive,Lighting,RideSafe,Metro Seller Hub,2025-08-26,499,288.71,4.1,1586
+P0082,FAS-WAT-0082,StyleStreet Watches Lite,Fashion,Watches,StyleStreet,QuickKart India,2023-07-24,1159,798.24,4.7,2179
+P0083,ELE-LAP-0083,PixelNest Laptops Classic,Electronics,Laptops,PixelNest,QuickKart India,2023-06-14,19839,12490.28,4.6,1370
+P0084,AUT-HEL-0084,ToolPro Helmets Classic,Automotive,Helmets,ToolPro,Cloud Retail,2023-05-21,6189,4266.52,4.4,986
+P0085,BOO-BUS-0085,BrightLeaf Business Plus,Books,Business,BrightLeaf,Metro Seller Hub,2023-03-01,359,186.65,4.1,213
+P0086,ELE-AUD-0086,SoundMax Audio Max,Electronics,Audio,SoundMax,Direct Brand Store,2024-01-04,9929,5747.82,3.9,721
+P0087,GRO-PET-0087,DailyBite Pet Supplies Plus,Grocery,Pet Supplies,DailyBite,Cloud Retail,2025-08-10,469,253.86,4.4,1203
+P0088,FAS-MEN-0088,TrendLoop Men Clothing Max,Fashion,Men Clothing,TrendLoop,QuickKart India,2023-08-07,1049,755.12,4.1,996
+P0089,TOY-PUZ-0089,FunSpark Puzzles Classic,Toys,Puzzles,FunSpark,Direct Brand Store,2023-04-11,889,547.47,4.6,2059
+P0090,BOO-BUS-0090,KidStory Business Max,Books,Business,KidStory,Direct Brand Store,2023-10-08,159,85.88,4.7,422

@@ -1,0 +1,125 @@
+﻿Return ID,Order ID,Product ID,Category,Order Date,Return Date,Return Reason,Refund Amount,Return Status,Product Condition,Refund Mode
+RET-00001,AMZ-20251225-000378,P0038,Books,2025-12-25,2025-12-29,Changed mind,63.9,Inspection Pending,Used,Replacement
+RET-00002,AMZ-20250621-001200,P0030,Grocery,2025-06-21,2025-06-24,Defective product,1756.54,Refunded,Used,Original Payment
+RET-00003,AMZ-20260125-000902,P0077,Books,2026-01-25,2026-02-05,Size/fit issue,173.11,Refunded,Used,Amazon Pay Balance
+RET-00004,AMZ-20260307-001193,P0018,Sports,2026-03-07,2026-03-28,Damaged item,520.54,Refunded,Sealed,Replacement
+RET-00005,AMZ-20250308-000695,P0064,Fashion,2025-03-08,2025-03-22,Damaged item,3826.12,Replacement Issued,Damaged,Original Payment
+RET-00006,AMZ-20251114-000854,P0029,Electronics,2025-11-14,2025-11-16,Changed mind,2760.46,Refunded,Damaged,Amazon Pay Balance
+RET-00007,AMZ-20250305-000646,P0089,Toys,2025-03-05,2025-03-22,Damaged item,766.67,Replacement Issued,Opened,Original Payment
+RET-00008,AMZ-20250820-001391,P0005,Toys,2025-08-20,2025-09-04,Defective product,349.53,Refunded,Damaged,Original Payment
+RET-00009,AMZ-20250203-000460,P0019,Toys,2025-02-03,2025-02-11,Not as expected,219.21,Refunded,Damaged,Replacement
+RET-00010,AMZ-20260429-000659,P0076,Beauty,2026-04-29,2026-05-09,Size/fit issue,1942.5,Refunded,Sealed,Replacement
+RET-00011,AMZ-20260130-000973,P0089,Toys,2026-01-30,2026-02-01,Defective product,611.2,Refunded,Damaged,Original Payment
+RET-00012,AMZ-20250124-000855,P0048,Beauty,2025-01-24,2025-01-31,Changed mind,466.5,Refunded,Damaged,Replacement
+RET-00013,AMZ-20251019-000111,P0059,Beauty,2025-10-19,2025-11-13,Late delivery,399.69,Refunded,Sealed,Amazon Pay Balance
+RET-00014,AMZ-20250917-001523,P0085,Books,2025-09-17,2025-10-06,Damaged item,513.62,Refunded,Sealed,Amazon Pay Balance
+RET-00015,AMZ-20250904-001512,P0048,Beauty,2025-09-04,2025-09-08,Not as expected,495.2,Replacement Issued,Damaged,Amazon Pay Balance
+RET-00016,AMZ-20260517-001163,P0031,Electronics,2026-05-17,2026-05-20,Damaged item,17620.08,Refunded,Opened,Amazon Pay Balance
+RET-00017,AMZ-20260224-001197,P0029,Electronics,2026-02-24,2026-03-16,Size/fit issue,5554.48,Replacement Issued,Opened,Replacement
+RET-00018,AMZ-20251030-000383,P0022,Beauty,2025-10-30,2025-11-22,Size/fit issue,619.78,Refunded,Opened,Original Payment
+RET-00019,AMZ-20250920-000462,P0042,Grocery,2025-09-20,2025-10-08,Changed mind,81.74,Refunded,Sealed,Amazon Pay Balance
+RET-00020,AMZ-20250128-000046,P0007,Toys,2025-01-28,2025-02-11,Size/fit issue,873.56,Inspection Pending,Opened,Amazon Pay Balance
+RET-00021,AMZ-20250210-001280,P0054,Books,2025-02-10,2025-03-03,Wrong item received,921.64,Inspection Pending,Damaged,Original Payment
+RET-00022,AMZ-20250223-000373,P0063,Books,2025-02-23,2025-03-12,Changed mind,78.53,Refunded,Sealed,Original Payment
+RET-00023,AMZ-20251030-000798,P0002,Electronics,2025-10-30,2025-11-20,Size/fit issue,7390.26,Refunded,Opened,Amazon Pay Balance
+RET-00024,AMZ-20250422-001209,P0048,Beauty,2025-04-22,2025-04-25,Damaged item,450.8,Refunded,Used,Original Payment
+RET-00025,AMZ-20250408-000975,P0020,Home & Kitchen,2025-04-08,2025-04-17,Not as expected,880.98,Inspection Pending,Damaged,Original Payment
+RET-00026,AMZ-20250629-000387,P0082,Fashion,2025-06-29,2025-07-22,Late delivery,975.99,Refunded,Damaged,Amazon Pay Balance
+RET-00027,AMZ-20250518-001156,P0003,Books,2025-05-18,2025-05-26,Not as expected,587.29,Refunded,Damaged,Replacement
+RET-00028,AMZ-20250801-001331,P0029,Electronics,2025-08-01,2025-08-19,Damaged item,2680.02,Inspection Pending,Used,Replacement
+RET-00029,AMZ-20251018-001752,P0070,Home & Kitchen,2025-10-18,2025-10-28,Wrong item received,5226.31,Refunded,Opened,Original Payment
+RET-00030,AMZ-20250615-001447,P0019,Toys,2025-06-15,2025-07-05,Not as expected,485.36,Refunded,Sealed,Amazon Pay Balance
+RET-00031,AMZ-20251216-001424,P0047,Electronics,2025-12-16,2025-12-19,Wrong item received,3206.45,Inspection Pending,Used,Replacement
+RET-00032,AMZ-20251020-000640,P0040,Automotive,2025-10-20,2025-10-25,Size/fit issue,1485.8,Replacement Issued,Sealed,Replacement
+RET-00033,AMZ-20260314-000876,P0065,Sports,2026-03-14,2026-03-20,Late delivery,3501.56,Refunded,Sealed,Original Payment
+RET-00034,AMZ-20251005-001036,P0013,Toys,2025-10-05,2025-10-26,Wrong item received,191.34,Refunded,Used,Replacement
+RET-00035,AMZ-20250513-001475,P0036,Beauty,2025-05-13,2025-06-06,Size/fit issue,493.22,Refunded,Used,Original Payment
+RET-00036,AMZ-20260115-000468,P0035,Books,2026-01-15,2026-02-01,Defective product,93.39,Refunded,Sealed,Original Payment
+RET-00037,AMZ-20250405-000869,P0059,Beauty,2025-04-05,2025-04-29,Late delivery,393.95,Refunded,Damaged,Replacement
+RET-00038,AMZ-20250204-000458,P0010,Sports,2025-02-04,2025-02-18,Late delivery,4047.9,Replacement Issued,Used,Amazon Pay Balance
+RET-00039,AMZ-20250208-000169,P0080,Electronics,2025-02-08,2025-02-18,Late delivery,12068.42,Refunded,Sealed,Amazon Pay Balance
+RET-00040,AMZ-20250220-000879,P0024,Beauty,2025-02-20,2025-02-26,Late delivery,764.11,Refunded,Damaged,Amazon Pay Balance
+RET-00041,AMZ-20251226-000443,P0030,Grocery,2025-12-26,2026-01-05,Size/fit issue,1395.95,Refunded,Sealed,Original Payment
+RET-00042,AMZ-20251115-000535,P0041,Beauty,2025-11-15,2025-11-30,Damaged item,961.67,Refunded,Opened,Amazon Pay Balance
+RET-00043,AMZ-20250821-000038,P0007,Toys,2025-08-21,2025-08-27,Changed mind,1189.28,Inspection Pending,Damaged,Original Payment
+RET-00044,AMZ-20250512-001232,P0060,Home & Kitchen,2025-05-12,2025-05-23,Damaged item,3585.34,Replacement Issued,Sealed,Amazon Pay Balance
+RET-00045,AMZ-20260215-000649,P0078,Fashion,2026-02-15,2026-02-17,Not as expected,5621.39,Replacement Issued,Damaged,Amazon Pay Balance
+RET-00046,AMZ-20251007-000857,P0058,Toys,2025-10-07,2025-10-23,Changed mind,380.22,Replacement Issued,Used,Replacement
+RET-00047,AMZ-20250716-000092,P0055,Electronics,2025-07-16,2025-07-27,Size/fit issue,12753.39,Refunded,Sealed,Amazon Pay Balance
+RET-00048,AMZ-20250820-000230,P0045,Beauty,2025-08-20,2025-08-28,Not as expected,727.55,Refunded,Damaged,Original Payment
+RET-00049,AMZ-20260111-001041,P0017,Toys,2026-01-11,2026-01-21,Not as expected,303.56,Refunded,Damaged,Original Payment
+RET-00050,AMZ-20250701-000344,P0041,Beauty,2025-07-01,2025-07-18,Wrong item received,989.83,Refunded,Opened,Replacement
+RET-00051,AMZ-20260412-001652,P0089,Toys,2026-04-12,2026-04-21,Not as expected,584.23,Replacement Issued,Damaged,Original Payment
+RET-00052,AMZ-20251103-000873,P0047,Electronics,2025-11-03,2025-11-24,Changed mind,5913.46,Refunded,Used,Original Payment
+RET-00053,AMZ-20260413-000332,P0062,Automotive,2026-04-13,2026-05-01,Wrong item received,2144.6,Refunded,Used,Original Payment
+RET-00054,AMZ-20251216-001141,P0015,Beauty,2025-12-16,2025-12-27,Size/fit issue,978.5,Refunded,Damaged,Replacement
+RET-00055,AMZ-20260203-001706,P0048,Beauty,2026-02-03,2026-02-24,Changed mind,458.46,Refunded,Damaged,Amazon Pay Balance
+RET-00056,AMZ-20250501-000034,P0028,Home & Kitchen,2025-05-01,2025-05-26,Changed mind,1789.88,Replacement Issued,Used,Amazon Pay Balance
+RET-00057,AMZ-20250616-000516,P0049,Fashion,2025-06-16,2025-06-19,Not as expected,5716.94,Inspection Pending,Sealed,Replacement
+RET-00058,AMZ-20250922-000454,P0018,Sports,2025-09-22,2025-10-07,Size/fit issue,1214.79,Refunded,Damaged,Amazon Pay Balance
+RET-00059,AMZ-20250702-001558,P0003,Books,2025-07-02,2025-07-14,Late delivery,344.91,Refunded,Used,Original Payment
+RET-00060,AMZ-20250107-000896,P0001,Home & Kitchen,2025-01-07,2025-01-10,Defective product,482.08,Refunded,Sealed,Amazon Pay Balance
+RET-00061,AMZ-20250926-000690,P0067,Sports,2025-09-26,2025-10-13,Late delivery,2326.9,Refunded,Sealed,Original Payment
+RET-00062,AMZ-20250901-001357,P0015,Beauty,2025-09-01,2025-09-19,Size/fit issue,1008.07,Refunded,Sealed,Replacement
+RET-00063,AMZ-20250717-000108,P0014,Automotive,2025-07-17,2025-08-09,Wrong item received,1065.62,Refunded,Damaged,Original Payment
+RET-00064,AMZ-20260321-001144,P0023,Automotive,2026-03-21,2026-03-24,Changed mind,1283.96,Replacement Issued,Sealed,Replacement
+RET-00065,AMZ-20250119-001793,P0008,Grocery,2025-01-19,2025-02-06,Not as expected,807.97,Refunded,Used,Original Payment
+RET-00066,AMZ-20250902-000627,P0007,Toys,2025-09-02,2025-09-25,Not as expected,1126.04,Refunded,Used,Amazon Pay Balance
+RET-00067,AMZ-20251103-001734,P0077,Books,2025-11-03,2025-11-21,Damaged item,167.79,Refunded,Damaged,Original Payment
+RET-00068,AMZ-20250916-001485,P0037,Toys,2025-09-16,2025-09-21,Not as expected,7823.27,Replacement Issued,Used,Replacement
+RET-00069,AMZ-20250804-001109,P0072,Home & Kitchen,2025-08-04,2025-08-28,Size/fit issue,3842.31,Inspection Pending,Used,Amazon Pay Balance
+RET-00070,AMZ-20260412-000622,P0056,Toys,2026-04-12,2026-04-29,Not as expected,174.29,Replacement Issued,Opened,Replacement
+RET-00071,AMZ-20260129-001269,P0039,Electronics,2026-01-29,2026-02-03,Late delivery,12739.75,Replacement Issued,Damaged,Replacement
+RET-00072,AMZ-20250407-000176,P0024,Beauty,2025-04-07,2025-04-14,Changed mind,825.14,Refunded,Used,Original Payment
+RET-00073,AMZ-20251011-001405,P0012,Books,2025-10-11,2025-11-02,Size/fit issue,273.64,Refunded,Damaged,Replacement
+RET-00074,AMZ-20251030-000196,P0060,Home & Kitchen,2025-10-30,2025-11-18,Wrong item received,10015.2,Refunded,Opened,Original Payment
+RET-00075,AMZ-20251015-000963,P0030,Grocery,2025-10-15,2025-11-08,Damaged item,1614.44,Refunded,Used,Original Payment
+RET-00076,AMZ-20250415-001787,P0088,Fashion,2025-04-15,2025-04-20,Wrong item received,1733.46,Refunded,Used,Original Payment
+RET-00077,AMZ-20260226-000526,P0006,Books,2026-02-26,2026-03-15,Late delivery,83.19,Replacement Issued,Damaged,Amazon Pay Balance
+RET-00078,AMZ-20250504-000561,P0040,Automotive,2025-05-04,2025-05-23,Defective product,448.53,Refunded,Damaged,Original Payment
+RET-00079,AMZ-20251215-001449,P0004,Toys,2025-12-15,2025-12-17,Changed mind,2087.54,Refunded,Used,Amazon Pay Balance
+RET-00080,AMZ-20260327-001574,P0068,Books,2026-03-27,2026-04-11,Damaged item,218.44,Replacement Issued,Sealed,Original Payment
+RET-00081,AMZ-20251101-000486,P0035,Books,2025-11-01,2025-11-26,Defective product,225.26,Refunded,Used,Original Payment
+RET-00082,AMZ-20251204-000077,P0024,Beauty,2025-12-04,2025-12-24,Changed mind,846.97,Refunded,Damaged,Replacement
+RET-00083,AMZ-20250521-000500,P0070,Home & Kitchen,2025-05-21,2025-06-01,Damaged item,5036.8,Refunded,Damaged,Replacement
+RET-00084,AMZ-20251113-000208,P0011,Fashion,2025-11-13,2025-12-07,Defective product,1943.99,Refunded,Opened,Amazon Pay Balance
+RET-00085,AMZ-20250929-000134,P0090,Books,2025-09-29,2025-10-04,Changed mind,119.17,Replacement Issued,Used,Replacement
+RET-00086,AMZ-20250624-001586,P0050,Fashion,2025-06-24,2025-07-02,Late delivery,1310.21,Refunded,Damaged,Amazon Pay Balance
+RET-00087,AMZ-20250728-001532,P0006,Books,2025-07-28,2025-08-13,Wrong item received,270.97,Refunded,Used,Replacement
+RET-00088,AMZ-20250910-000217,P0036,Beauty,2025-09-10,2025-10-04,Changed mind,499.57,Inspection Pending,Opened,Replacement
+RET-00089,AMZ-20250304-000859,P0034,Home & Kitchen,2025-03-04,2025-03-21,Size/fit issue,2946.54,Replacement Issued,Damaged,Original Payment
+RET-00090,AMZ-20260405-000911,P0009,Fashion,2026-04-05,2026-04-25,Damaged item,499.0,Refunded,Sealed,Amazon Pay Balance
+RET-00091,AMZ-20250124-000515,P0088,Fashion,2025-01-24,2025-02-17,Late delivery,938.63,Refunded,Damaged,Original Payment
+RET-00092,AMZ-20250914-001705,P0084,Automotive,2025-09-14,2025-10-08,Defective product,5327.65,Refunded,Used,Amazon Pay Balance
+RET-00093,AMZ-20250514-000830,P0086,Electronics,2025-05-14,2025-05-23,Wrong item received,8219.22,Refunded,Opened,Amazon Pay Balance
+RET-00094,AMZ-20250905-000958,P0082,Fashion,2025-09-05,2025-09-19,Size/fit issue,1805.45,Refunded,Sealed,Original Payment
+RET-00095,AMZ-20260417-000391,P0085,Books,2026-04-17,2026-04-22,Late delivery,213.82,Replacement Issued,Used,Amazon Pay Balance
+RET-00096,AMZ-20250121-001669,P0078,Fashion,2025-01-21,2025-01-27,Size/fit issue,1228.46,Refunded,Opened,Amazon Pay Balance
+RET-00097,AMZ-20250613-000315,P0065,Sports,2025-06-13,2025-07-03,Changed mind,3864.95,Refunded,Sealed,Amazon Pay Balance
+RET-00098,AMZ-20250728-001164,P0007,Toys,2025-07-28,2025-08-12,Wrong item received,745.64,Refunded,Damaged,Original Payment
+RET-00099,AMZ-20250119-000606,P0025,Toys,2025-01-19,2025-02-12,Not as expected,139.57,Refunded,Sealed,Replacement
+RET-00100,AMZ-20251018-000801,P0046,Grocery,2025-10-18,2025-10-29,Not as expected,680.4,Refunded,Used,Replacement
+RET-00101,AMZ-20250621-000705,P0047,Electronics,2025-06-21,2025-07-06,Damaged item,2707.97,Inspection Pending,Opened,Amazon Pay Balance
+RET-00102,AMZ-20251103-000676,P0081,Automotive,2025-11-03,2025-11-06,Wrong item received,787.96,Refunded,Sealed,Amazon Pay Balance
+RET-00103,AMZ-20251107-000158,P0022,Beauty,2025-11-07,2025-11-29,Damaged item,2689.27,Refunded,Damaged,Replacement
+RET-00104,AMZ-20260509-000642,P0058,Toys,2026-05-09,2026-05-20,Wrong item received,1473.24,Replacement Issued,Opened,Amazon Pay Balance
+RET-00105,AMZ-20250104-001665,P0035,Books,2025-01-04,2025-01-19,Wrong item received,64.82,Refunded,Used,Replacement
+RET-00106,AMZ-20250825-000008,P0018,Sports,2025-08-25,2025-09-01,Size/fit issue,582.49,Refunded,Used,Replacement
+RET-00107,AMZ-20250106-001184,P0069,Beauty,2025-01-06,2025-01-08,Size/fit issue,2202.39,Refunded,Damaged,Original Payment
+RET-00108,AMZ-20251116-001415,P0022,Beauty,2025-11-16,2025-12-09,Late delivery,872.48,Replacement Issued,Opened,Amazon Pay Balance
+RET-00109,AMZ-20250819-000734,P0074,Home & Kitchen,2025-08-19,2025-08-21,Defective product,10827.69,Inspection Pending,Opened,Original Payment
+RET-00110,AMZ-20260125-001007,P0007,Toys,2026-01-25,2026-01-31,Defective product,2212.84,Refunded,Used,Amazon Pay Balance
+RET-00111,AMZ-20260115-001371,P0084,Automotive,2026-01-15,2026-01-31,Wrong item received,5014.62,Refunded,Sealed,Amazon Pay Balance
+RET-00112,AMZ-20251001-000837,P0001,Home & Kitchen,2025-10-01,2025-10-10,Damaged item,616.51,Refunded,Sealed,Replacement
+RET-00113,AMZ-20250418-000355,P0063,Books,2025-04-18,2025-05-03,Wrong item received,84.38,Refunded,Opened,Replacement
+RET-00114,AMZ-20251112-001277,P0061,Automotive,2025-11-12,2025-11-19,Not as expected,1211.94,Refunded,Sealed,Amazon Pay Balance
+RET-00115,AMZ-20251102-000778,P0027,Sports,2025-11-02,2025-11-21,Wrong item received,5397.01,Refunded,Sealed,Original Payment
+RET-00116,AMZ-20251104-000165,P0079,Grocery,2025-11-04,2025-11-22,Wrong item received,525.97,Refunded,Opened,Original Payment
+RET-00117,AMZ-20250114-001695,P0056,Toys,2025-01-14,2025-01-23,Defective product,329.34,Refunded,Used,Amazon Pay Balance
+RET-00118,AMZ-20250521-000232,P0087,Grocery,2025-05-21,2025-06-03,Wrong item received,983.04,Refunded,Sealed,Amazon Pay Balance
+RET-00119,AMZ-20260228-001411,P0059,Beauty,2026-02-28,2026-03-05,Size/fit issue,788.5,Inspection Pending,Damaged,Replacement
+RET-00120,AMZ-20250217-000005,P0078,Fashion,2025-02-17,2025-03-02,Size/fit issue,1625.44,Refunded,Opened,Replacement
+RET-00121,AMZ-20251126-001135,P0008,Grocery,2025-11-26,2025-12-09,Late delivery,431.41,Refunded,Damaged,Amazon Pay Balance
+RET-00122,AMZ-20260119-000691,P0061,Automotive,2026-01-19,2026-01-23,Damaged item,2189.41,Refunded,Used,Replacement
+RET-00123,AMZ-20251031-001170,P0027,Sports,2025-10-31,2025-11-07,Wrong item received,2311.31,Refunded,Opened,Amazon Pay Balance
+RET-00124,AMZ-20250917-000948,P0023,Automotive,2025-09-17,2025-09-26,Size/fit issue,563.95,Refunded,Opened,Amazon Pay Balance

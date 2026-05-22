@@ -1,0 +1,651 @@
+﻿Customer ID,Customer Name,Segment,Age Band,Gender,State,City,Region,Signup Date,Prime Member,Loyalty Tier,Preferred Device
+C00001,Customer 00001,Deal Seeker,18-24,Male,Karnataka,Mangaluru,South,2022-09-27,Yes,Silver,Mobile Web
+C00002,Customer 00002,New,55+,Other/Prefer not to say,West Bengal,Howrah,East,2024-01-20,No,Gold,Mobile Web
+C00003,Customer 00003,Prime Loyalist,35-44,Female,Delhi,Rohini,North,2023-08-28,No,Platinum,Mobile Web
+C00004,Customer 00004,Deal Seeker,45-54,Other/Prefer not to say,Maharashtra,Pune,West,2025-10-13,Yes,Gold,Mobile Web
+C00005,Customer 00005,New,35-44,Other/Prefer not to say,Maharashtra,Nashik,West,2025-10-09,No,Silver,Mobile Web
+C00006,Customer 00006,Deal Seeker,35-44,Other/Prefer not to say,Gujarat,Ahmedabad,West,2025-02-23,No,Silver,Mobile App
+C00007,Customer 00007,Prime Loyalist,18-24,Female,Maharashtra,Nashik,West,2022-10-14,Yes,Silver,Mobile Web
+C00008,Customer 00008,New,35-44,Other/Prefer not to say,Rajasthan,Jaipur,North,2024-07-18,No,Bronze,Desktop
+C00009,Customer 00009,High Value,18-24,Male,Uttar Pradesh,Kanpur,North,2025-09-03,No,Gold,Desktop
+C00010,Customer 00010,New,35-44,Female,West Bengal,Durgapur,East,2023-04-29,Yes,Silver,Desktop
+C00011,Customer 00011,New,18-24,Other/Prefer not to say,Gujarat,Vadodara,West,2024-07-20,Yes,Platinum,Mobile App
+C00012,Customer 00012,New,25-34,Female,Kerala,Kochi,South,2025-03-02,Yes,Platinum,Desktop
+C00013,Customer 00013,Deal Seeker,18-24,Male,Tamil Nadu,Coimbatore,South,2025-05-05,Yes,Gold,Mobile App
+C00014,Customer 00014,Deal Seeker,18-24,Male,Delhi,Rohini,North,2022-09-27,Yes,Gold,Mobile App
+C00015,Customer 00015,New,55+,Female,Kerala,Kozhikode,South,2024-05-12,Yes,Bronze,Desktop
+C00016,Customer 00016,Returning,55+,Female,Maharashtra,Nashik,West,2024-07-14,Yes,Silver,Desktop
+C00017,Customer 00017,Returning,45-54,Male,Karnataka,Mangaluru,South,2024-09-07,No,Bronze,Desktop
+C00018,Customer 00018,Deal Seeker,55+,Female,Maharashtra,Nashik,West,2023-10-22,No,Gold,Mobile App
+C00019,Customer 00019,High Value,55+,Other/Prefer not to say,Delhi,Rohini,North,2024-02-20,No,Gold,Mobile Web
+C00020,Customer 00020,New,55+,Other/Prefer not to say,Rajasthan,Kota,North,2025-08-26,No,Gold,Mobile App
+C00021,Customer 00021,Prime Loyalist,45-54,Other/Prefer not to say,West Bengal,Siliguri,East,2024-03-27,Yes,Gold,Mobile App
+C00022,Customer 00022,Returning,45-54,Female,Gujarat,Rajkot,West,2025-11-07,Yes,Platinum,Mobile App
+C00023,Customer 00023,Returning,55+,Female,Maharashtra,Mumbai,West,2022-09-24,No,Silver,Desktop
+C00024,Customer 00024,Deal Seeker,45-54,Other/Prefer not to say,Uttar Pradesh,Ghaziabad,North,2026-03-17,No,Gold,Mobile App
+C00025,Customer 00025,Returning,45-54,Female,Telangana,Nizamabad,South,2025-09-06,No,Bronze,Mobile App
+C00026,Customer 00026,New,55+,Other/Prefer not to say,Gujarat,Vadodara,West,2024-05-28,Yes,Bronze,Desktop
+C00027,Customer 00027,High Value,25-34,Male,Uttar Pradesh,Lucknow,North,2022-03-01,No,Gold,Desktop
+C00028,Customer 00028,Returning,45-54,Female,Telangana,Nizamabad,South,2025-09-08,Yes,Bronze,Mobile App
+C00029,Customer 00029,Deal Seeker,25-34,Male,Karnataka,Bengaluru,South,2023-11-30,Yes,Silver,Mobile Web
+C00030,Customer 00030,Prime Loyalist,18-24,Male,Gujarat,Ahmedabad,West,2022-04-12,Yes,Gold,Mobile Web
+C00031,Customer 00031,High Value,18-24,Male,West Bengal,Siliguri,East,2024-11-15,No,Bronze,Mobile Web
+C00032,Customer 00032,Deal Seeker,18-24,Female,Maharashtra,Nagpur,West,2023-09-24,No,Silver,Mobile Web
+C00033,Customer 00033,New,35-44,Male,Kerala,Kochi,South,2022-10-09,Yes,Bronze,Mobile Web
+C00034,Customer 00034,Returning,25-34,Other/Prefer not to say,Maharashtra,Mumbai,West,2024-12-26,No,Bronze,Desktop
+C00035,Customer 00035,Returning,18-24,Male,Gujarat,Ahmedabad,West,2024-07-30,No,Silver,Desktop
+C00036,Customer 00036,Deal Seeker,35-44,Female,West Bengal,Siliguri,East,2022-02-12,No,Bronze,Desktop
+C00037,Customer 00037,New,45-54,Other/Prefer not to say,Rajasthan,Jodhpur,North,2025-04-21,No,Bronze,Mobile App
+C00038,Customer 00038,Deal Seeker,55+,Other/Prefer not to say,West Bengal,Durgapur,East,2022-06-06,Yes,Gold,Mobile App
+C00039,Customer 00039,Prime Loyalist,25-34,Female,Uttar Pradesh,Noida,North,2025-08-14,Yes,Gold,Mobile App
+C00040,Customer 00040,New,18-24,Female,Delhi,Rohini,North,2025-09-04,No,Gold,Desktop
+C00041,Customer 00041,Deal Seeker,55+,Male,Rajasthan,Kota,North,2025-03-02,No,Silver,Desktop
+C00042,Customer 00042,Returning,55+,Female,Gujarat,Surat,West,2023-07-17,No,Silver,Mobile Web
+C00043,Customer 00043,Returning,18-24,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2023-08-11,No,Bronze,Mobile App
+C00044,Customer 00044,Returning,45-54,Other/Prefer not to say,Kerala,Thrissur,South,2022-03-26,No,Gold,Desktop
+C00045,Customer 00045,High Value,18-24,Male,Tamil Nadu,Madurai,South,2024-07-11,No,Platinum,Desktop
+C00046,Customer 00046,New,55+,Other/Prefer not to say,Maharashtra,Pune,West,2024-12-09,No,Platinum,Mobile App
+C00047,Customer 00047,Prime Loyalist,55+,Female,Gujarat,Vadodara,West,2025-10-22,Yes,Gold,Desktop
+C00048,Customer 00048,Returning,55+,Female,Gujarat,Ahmedabad,West,2023-06-01,No,Silver,Mobile Web
+C00049,Customer 00049,Prime Loyalist,45-54,Female,Maharashtra,Pune,West,2025-09-18,Yes,Gold,Desktop
+C00050,Customer 00050,High Value,55+,Female,Maharashtra,Nagpur,West,2022-09-19,No,Bronze,Desktop
+C00051,Customer 00051,New,45-54,Female,West Bengal,Durgapur,East,2023-12-01,Yes,Platinum,Mobile App
+C00052,Customer 00052,New,55+,Other/Prefer not to say,Delhi,Dwarka,North,2026-04-28,No,Bronze,Desktop
+C00053,Customer 00053,Prime Loyalist,25-34,Female,Karnataka,Mangaluru,South,2022-11-12,Yes,Silver,Desktop
+C00054,Customer 00054,Deal Seeker,25-34,Male,Kerala,Thiruvananthapuram,South,2026-01-13,Yes,Silver,Desktop
+C00055,Customer 00055,Returning,25-34,Male,Telangana,Karimnagar,South,2024-08-18,Yes,Platinum,Desktop
+C00056,Customer 00056,Returning,45-54,Female,Kerala,Thrissur,South,2024-12-16,Yes,Silver,Mobile App
+C00057,Customer 00057,Prime Loyalist,55+,Female,Kerala,Thiruvananthapuram,South,2024-01-31,Yes,Silver,Desktop
+C00058,Customer 00058,Returning,25-34,Male,Uttar Pradesh,Lucknow,North,2024-11-17,No,Bronze,Mobile App
+C00059,Customer 00059,Prime Loyalist,55+,Male,Tamil Nadu,Salem,South,2024-03-22,No,Silver,Mobile App
+C00060,Customer 00060,Returning,35-44,Female,West Bengal,Kolkata,East,2026-01-03,Yes,Platinum,Mobile App
+C00061,Customer 00061,Prime Loyalist,45-54,Male,Karnataka,Mangaluru,South,2026-04-04,Yes,Gold,Desktop
+C00062,Customer 00062,New,55+,Other/Prefer not to say,Karnataka,Bengaluru,South,2026-01-29,Yes,Bronze,Mobile Web
+C00063,Customer 00063,Returning,55+,Male,Maharashtra,Nagpur,West,2025-08-01,Yes,Bronze,Mobile App
+C00064,Customer 00064,High Value,25-34,Male,Maharashtra,Nashik,West,2023-05-11,Yes,Silver,Mobile Web
+C00065,Customer 00065,Returning,55+,Male,Karnataka,Mangaluru,South,2022-06-25,No,Gold,Mobile App
+C00066,Customer 00066,Returning,35-44,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2024-02-04,No,Silver,Mobile App
+C00067,Customer 00067,Returning,55+,Other/Prefer not to say,Gujarat,Ahmedabad,West,2026-04-30,No,Silver,Mobile Web
+C00068,Customer 00068,Returning,45-54,Other/Prefer not to say,Delhi,New Delhi,North,2026-05-15,Yes,Silver,Mobile Web
+C00069,Customer 00069,New,25-34,Female,Delhi,Dwarka,North,2023-08-24,No,Silver,Mobile App
+C00070,Customer 00070,Prime Loyalist,45-54,Male,Karnataka,Mangaluru,South,2025-01-17,Yes,Platinum,Mobile App
+C00071,Customer 00071,Returning,35-44,Female,Tamil Nadu,Madurai,South,2023-11-11,No,Gold,Mobile Web
+C00072,Customer 00072,Deal Seeker,45-54,Other/Prefer not to say,West Bengal,Siliguri,East,2023-01-18,No,Silver,Mobile Web
+C00073,Customer 00073,Deal Seeker,25-34,Other/Prefer not to say,Gujarat,Vadodara,West,2025-05-18,No,Bronze,Mobile Web
+C00074,Customer 00074,New,45-54,Female,Gujarat,Ahmedabad,West,2025-05-19,No,Bronze,Desktop
+C00075,Customer 00075,Returning,45-54,Male,Rajasthan,Jodhpur,North,2025-06-13,No,Platinum,Desktop
+C00076,Customer 00076,Deal Seeker,25-34,Female,Karnataka,Bengaluru,South,2026-03-16,No,Silver,Mobile App
+C00077,Customer 00077,New,35-44,Male,Kerala,Thrissur,South,2024-01-21,Yes,Gold,Desktop
+C00078,Customer 00078,Deal Seeker,18-24,Other/Prefer not to say,Karnataka,Mysuru,South,2026-04-12,No,Silver,Mobile App
+C00079,Customer 00079,Returning,18-24,Other/Prefer not to say,Uttar Pradesh,Ghaziabad,North,2022-08-21,No,Bronze,Mobile App
+C00080,Customer 00080,Prime Loyalist,45-54,Female,Rajasthan,Kota,North,2025-12-12,Yes,Gold,Desktop
+C00081,Customer 00081,New,45-54,Female,Telangana,Karimnagar,South,2022-12-20,Yes,Bronze,Desktop
+C00082,Customer 00082,Deal Seeker,25-34,Other/Prefer not to say,Gujarat,Vadodara,West,2023-09-07,No,Bronze,Desktop
+C00083,Customer 00083,Returning,25-34,Male,Delhi,Rohini,North,2022-10-12,Yes,Bronze,Mobile App
+C00084,Customer 00084,Returning,18-24,Male,Gujarat,Vadodara,West,2022-06-26,No,Bronze,Mobile Web
+C00085,Customer 00085,Deal Seeker,18-24,Male,Rajasthan,Kota,North,2023-10-12,No,Bronze,Mobile Web
+C00086,Customer 00086,New,25-34,Female,Uttar Pradesh,Ghaziabad,North,2025-04-18,No,Silver,Mobile Web
+C00087,Customer 00087,Deal Seeker,35-44,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2022-11-28,No,Bronze,Mobile App
+C00088,Customer 00088,Prime Loyalist,35-44,Female,Gujarat,Vadodara,West,2025-02-02,Yes,Silver,Desktop
+C00089,Customer 00089,Returning,25-34,Other/Prefer not to say,Telangana,Hyderabad,South,2022-11-12,Yes,Platinum,Desktop
+C00090,Customer 00090,Prime Loyalist,18-24,Female,Kerala,Kozhikode,South,2022-02-28,Yes,Gold,Desktop
+C00091,Customer 00091,High Value,18-24,Male,Kerala,Kozhikode,South,2025-08-01,No,Silver,Desktop
+C00092,Customer 00092,High Value,45-54,Male,Uttar Pradesh,Ghaziabad,North,2025-11-03,Yes,Bronze,Mobile Web
+C00093,Customer 00093,New,55+,Female,Maharashtra,Mumbai,West,2023-11-28,No,Silver,Mobile Web
+C00094,Customer 00094,Prime Loyalist,18-24,Male,Gujarat,Vadodara,West,2025-02-24,Yes,Silver,Mobile App
+C00095,Customer 00095,Returning,45-54,Other/Prefer not to say,Rajasthan,Jaipur,North,2023-08-18,Yes,Bronze,Mobile Web
+C00096,Customer 00096,Deal Seeker,25-34,Male,Tamil Nadu,Coimbatore,South,2023-01-24,No,Gold,Desktop
+C00097,Customer 00097,Prime Loyalist,55+,Male,Rajasthan,Kota,North,2024-03-16,Yes,Bronze,Mobile App
+C00098,Customer 00098,New,45-54,Male,Tamil Nadu,Madurai,South,2025-09-01,Yes,Silver,Desktop
+C00099,Customer 00099,Returning,45-54,Male,Karnataka,Bengaluru,South,2026-04-14,No,Gold,Mobile App
+C00100,Customer 00100,High Value,45-54,Other/Prefer not to say,West Bengal,Kolkata,East,2022-05-31,Yes,Silver,Mobile Web
+C00101,Customer 00101,Deal Seeker,18-24,Male,Uttar Pradesh,Ghaziabad,North,2022-09-21,No,Silver,Mobile Web
+C00102,Customer 00102,Deal Seeker,18-24,Female,Gujarat,Vadodara,West,2024-10-21,Yes,Silver,Mobile App
+C00103,Customer 00103,Deal Seeker,25-34,Male,Delhi,Rohini,North,2024-11-21,No,Bronze,Desktop
+C00104,Customer 00104,Returning,35-44,Other/Prefer not to say,Gujarat,Surat,West,2025-04-30,No,Gold,Desktop
+C00105,Customer 00105,Deal Seeker,35-44,Other/Prefer not to say,Uttar Pradesh,Kanpur,North,2024-01-25,Yes,Gold,Mobile App
+C00106,Customer 00106,Deal Seeker,55+,Male,West Bengal,Durgapur,East,2022-02-24,No,Gold,Mobile Web
+C00107,Customer 00107,Deal Seeker,55+,Male,Kerala,Thiruvananthapuram,South,2025-07-12,No,Bronze,Mobile App
+C00108,Customer 00108,High Value,35-44,Male,Tamil Nadu,Chennai,South,2024-06-22,No,Bronze,Mobile App
+C00109,Customer 00109,Returning,18-24,Other/Prefer not to say,West Bengal,Howrah,East,2026-02-15,No,Platinum,Mobile App
+C00110,Customer 00110,High Value,35-44,Female,Uttar Pradesh,Noida,North,2024-02-11,No,Silver,Mobile Web
+C00111,Customer 00111,High Value,35-44,Other/Prefer not to say,Uttar Pradesh,Ghaziabad,North,2025-10-26,No,Gold,Mobile Web
+C00112,Customer 00112,Returning,35-44,Other/Prefer not to say,Tamil Nadu,Coimbatore,South,2023-09-02,Yes,Platinum,Mobile App
+C00113,Customer 00113,Returning,35-44,Male,Rajasthan,Jodhpur,North,2026-01-17,No,Platinum,Mobile App
+C00114,Customer 00114,Prime Loyalist,25-34,Male,Kerala,Thrissur,South,2026-05-03,Yes,Bronze,Mobile App
+C00115,Customer 00115,Returning,25-34,Female,Telangana,Hyderabad,South,2024-09-08,No,Bronze,Desktop
+C00116,Customer 00116,New,18-24,Other/Prefer not to say,Telangana,Nizamabad,South,2023-05-12,No,Silver,Desktop
+C00117,Customer 00117,New,25-34,Female,Tamil Nadu,Coimbatore,South,2022-07-25,No,Gold,Desktop
+C00118,Customer 00118,High Value,25-34,Male,Delhi,Saket,North,2025-08-25,No,Silver,Mobile Web
+C00119,Customer 00119,Prime Loyalist,18-24,Female,Telangana,Hyderabad,South,2024-12-31,Yes,Silver,Mobile Web
+C00120,Customer 00120,Prime Loyalist,35-44,Female,Delhi,New Delhi,North,2026-03-14,Yes,Silver,Mobile App
+C00121,Customer 00121,Prime Loyalist,55+,Other/Prefer not to say,Telangana,Hyderabad,South,2025-08-06,Yes,Silver,Mobile Web
+C00122,Customer 00122,Returning,45-54,Other/Prefer not to say,Delhi,Saket,North,2026-02-06,No,Bronze,Mobile Web
+C00123,Customer 00123,Deal Seeker,25-34,Female,Delhi,New Delhi,North,2026-03-31,No,Silver,Desktop
+C00124,Customer 00124,Returning,25-34,Male,West Bengal,Siliguri,East,2023-01-14,Yes,Gold,Mobile Web
+C00125,Customer 00125,Returning,35-44,Other/Prefer not to say,Tamil Nadu,Chennai,South,2023-11-07,Yes,Gold,Desktop
+C00126,Customer 00126,Returning,18-24,Male,Kerala,Kochi,South,2025-09-29,Yes,Bronze,Mobile Web
+C00127,Customer 00127,Deal Seeker,35-44,Other/Prefer not to say,Delhi,Saket,North,2026-04-26,No,Gold,Mobile App
+C00128,Customer 00128,High Value,45-54,Other/Prefer not to say,Telangana,Nizamabad,South,2022-11-10,Yes,Bronze,Desktop
+C00129,Customer 00129,Deal Seeker,25-34,Female,Gujarat,Rajkot,West,2025-09-22,No,Gold,Desktop
+C00130,Customer 00130,Returning,18-24,Female,Kerala,Kochi,South,2025-03-01,No,Silver,Desktop
+C00131,Customer 00131,High Value,45-54,Female,Uttar Pradesh,Noida,North,2024-12-01,Yes,Bronze,Desktop
+C00132,Customer 00132,New,25-34,Other/Prefer not to say,Tamil Nadu,Salem,South,2024-07-17,No,Gold,Mobile Web
+C00133,Customer 00133,High Value,45-54,Male,Rajasthan,Jaipur,North,2022-02-14,No,Bronze,Mobile App
+C00134,Customer 00134,New,18-24,Male,Tamil Nadu,Chennai,South,2022-05-04,Yes,Bronze,Mobile App
+C00135,Customer 00135,New,45-54,Male,Telangana,Karimnagar,South,2026-02-02,Yes,Silver,Mobile Web
+C00136,Customer 00136,Returning,25-34,Other/Prefer not to say,Rajasthan,Kota,North,2025-01-09,No,Gold,Mobile Web
+C00137,Customer 00137,Prime Loyalist,18-24,Female,Maharashtra,Pune,West,2023-04-02,Yes,Bronze,Mobile Web
+C00138,Customer 00138,Returning,25-34,Male,Rajasthan,Kota,North,2023-12-10,No,Bronze,Mobile App
+C00139,Customer 00139,Deal Seeker,25-34,Female,Maharashtra,Mumbai,West,2022-02-02,No,Gold,Mobile App
+C00140,Customer 00140,Returning,18-24,Male,Maharashtra,Mumbai,West,2023-05-17,No,Gold,Mobile Web
+C00141,Customer 00141,Deal Seeker,25-34,Other/Prefer not to say,Tamil Nadu,Coimbatore,South,2023-08-16,No,Bronze,Desktop
+C00142,Customer 00142,Returning,25-34,Male,Gujarat,Vadodara,West,2024-12-03,No,Platinum,Mobile Web
+C00143,Customer 00143,High Value,45-54,Other/Prefer not to say,Telangana,Hyderabad,South,2022-12-25,No,Gold,Mobile Web
+C00144,Customer 00144,Prime Loyalist,45-54,Male,Karnataka,Mangaluru,South,2023-10-15,Yes,Gold,Mobile App
+C00145,Customer 00145,New,35-44,Other/Prefer not to say,Telangana,Karimnagar,South,2023-04-07,No,Bronze,Mobile App
+C00146,Customer 00146,High Value,45-54,Female,Rajasthan,Jaipur,North,2022-10-02,No,Silver,Mobile Web
+C00147,Customer 00147,High Value,55+,Other/Prefer not to say,Tamil Nadu,Madurai,South,2022-07-09,No,Gold,Mobile App
+C00148,Customer 00148,Returning,25-34,Other/Prefer not to say,Karnataka,Mangaluru,South,2022-05-30,No,Bronze,Desktop
+C00149,Customer 00149,Returning,25-34,Female,Uttar Pradesh,Noida,North,2022-02-01,No,Bronze,Desktop
+C00150,Customer 00150,Prime Loyalist,25-34,Other/Prefer not to say,Maharashtra,Nashik,West,2024-03-23,No,Gold,Mobile Web
+C00151,Customer 00151,Returning,55+,Male,Telangana,Karimnagar,South,2024-01-07,No,Bronze,Mobile Web
+C00152,Customer 00152,Deal Seeker,45-54,Female,Maharashtra,Nashik,West,2023-10-03,Yes,Bronze,Desktop
+C00153,Customer 00153,New,45-54,Male,Tamil Nadu,Coimbatore,South,2026-01-14,No,Silver,Mobile App
+C00154,Customer 00154,Returning,35-44,Male,Tamil Nadu,Madurai,South,2025-02-01,No,Bronze,Mobile Web
+C00155,Customer 00155,New,55+,Male,Rajasthan,Kota,North,2026-01-15,No,Bronze,Mobile App
+C00156,Customer 00156,Returning,18-24,Female,Uttar Pradesh,Lucknow,North,2025-09-30,No,Bronze,Mobile Web
+C00157,Customer 00157,New,35-44,Female,Delhi,Dwarka,North,2024-07-22,Yes,Bronze,Desktop
+C00158,Customer 00158,High Value,18-24,Female,Kerala,Thrissur,South,2024-04-22,Yes,Silver,Desktop
+C00159,Customer 00159,New,18-24,Female,Telangana,Nizamabad,South,2023-01-03,No,Gold,Desktop
+C00160,Customer 00160,New,45-54,Female,Delhi,Dwarka,North,2023-07-02,No,Gold,Mobile Web
+C00161,Customer 00161,High Value,18-24,Other/Prefer not to say,West Bengal,Siliguri,East,2025-11-01,No,Bronze,Desktop
+C00162,Customer 00162,Returning,18-24,Other/Prefer not to say,Karnataka,Bengaluru,South,2025-07-28,Yes,Silver,Mobile App
+C00163,Customer 00163,Prime Loyalist,55+,Female,Maharashtra,Nashik,West,2022-07-15,Yes,Bronze,Mobile App
+C00164,Customer 00164,Returning,55+,Other/Prefer not to say,Tamil Nadu,Salem,South,2023-07-29,No,Gold,Desktop
+C00165,Customer 00165,Prime Loyalist,25-34,Other/Prefer not to say,Karnataka,Mysuru,South,2025-04-17,Yes,Platinum,Mobile Web
+C00166,Customer 00166,New,55+,Male,Maharashtra,Nagpur,West,2024-03-07,Yes,Gold,Mobile Web
+C00167,Customer 00167,Returning,25-34,Female,Delhi,New Delhi,North,2024-06-14,No,Bronze,Mobile Web
+C00168,Customer 00168,Prime Loyalist,45-54,Female,Kerala,Thrissur,South,2024-07-11,Yes,Silver,Mobile Web
+C00169,Customer 00169,Returning,55+,Male,Uttar Pradesh,Kanpur,North,2022-06-25,No,Gold,Mobile App
+C00170,Customer 00170,Returning,45-54,Male,Maharashtra,Mumbai,West,2022-11-12,Yes,Gold,Mobile Web
+C00171,Customer 00171,New,18-24,Female,Maharashtra,Mumbai,West,2023-07-07,Yes,Silver,Mobile App
+C00172,Customer 00172,Returning,18-24,Male,Delhi,Saket,North,2022-02-23,No,Silver,Desktop
+C00173,Customer 00173,Prime Loyalist,18-24,Other/Prefer not to say,Maharashtra,Nagpur,West,2026-05-15,Yes,Silver,Desktop
+C00174,Customer 00174,Deal Seeker,45-54,Female,Tamil Nadu,Coimbatore,South,2023-07-04,Yes,Bronze,Mobile App
+C00175,Customer 00175,Returning,35-44,Female,Delhi,Saket,North,2024-01-10,Yes,Gold,Desktop
+C00176,Customer 00176,Returning,35-44,Other/Prefer not to say,Rajasthan,Udaipur,North,2024-03-21,Yes,Bronze,Mobile Web
+C00177,Customer 00177,Returning,25-34,Male,Gujarat,Rajkot,West,2025-05-02,No,Gold,Mobile Web
+C00178,Customer 00178,Returning,35-44,Other/Prefer not to say,Kerala,Thiruvananthapuram,South,2023-10-16,Yes,Silver,Desktop
+C00179,Customer 00179,Returning,18-24,Other/Prefer not to say,Rajasthan,Udaipur,North,2024-01-18,Yes,Gold,Mobile App
+C00180,Customer 00180,Deal Seeker,25-34,Male,Kerala,Thiruvananthapuram,South,2024-08-03,No,Platinum,Mobile Web
+C00181,Customer 00181,Deal Seeker,25-34,Other/Prefer not to say,Maharashtra,Nashik,West,2023-06-02,Yes,Bronze,Mobile Web
+C00182,Customer 00182,Returning,55+,Other/Prefer not to say,West Bengal,Kolkata,East,2024-12-30,No,Silver,Mobile Web
+C00183,Customer 00183,Deal Seeker,55+,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2025-01-04,Yes,Gold,Mobile App
+C00184,Customer 00184,High Value,55+,Other/Prefer not to say,Maharashtra,Pune,West,2022-04-01,Yes,Silver,Desktop
+C00185,Customer 00185,Prime Loyalist,25-34,Other/Prefer not to say,West Bengal,Durgapur,East,2023-06-14,Yes,Bronze,Desktop
+C00186,Customer 00186,Returning,55+,Female,Uttar Pradesh,Noida,North,2025-04-20,No,Gold,Mobile Web
+C00187,Customer 00187,New,25-34,Male,Karnataka,Hubballi,South,2022-08-26,No,Platinum,Mobile Web
+C00188,Customer 00188,Deal Seeker,45-54,Other/Prefer not to say,Gujarat,Rajkot,West,2022-07-19,No,Bronze,Desktop
+C00189,Customer 00189,New,35-44,Other/Prefer not to say,Rajasthan,Jodhpur,North,2022-02-16,Yes,Gold,Mobile App
+C00190,Customer 00190,Returning,45-54,Female,Delhi,Dwarka,North,2024-05-23,No,Bronze,Mobile Web
+C00191,Customer 00191,High Value,25-34,Male,Delhi,Dwarka,North,2025-06-11,No,Bronze,Desktop
+C00192,Customer 00192,New,18-24,Other/Prefer not to say,West Bengal,Siliguri,East,2025-12-12,Yes,Bronze,Mobile App
+C00193,Customer 00193,Returning,45-54,Other/Prefer not to say,Uttar Pradesh,Noida,North,2025-10-05,Yes,Bronze,Desktop
+C00194,Customer 00194,High Value,55+,Female,Gujarat,Rajkot,West,2024-07-26,No,Bronze,Desktop
+C00195,Customer 00195,Deal Seeker,25-34,Male,Telangana,Hyderabad,South,2022-08-28,Yes,Bronze,Desktop
+C00196,Customer 00196,Returning,45-54,Other/Prefer not to say,Delhi,Saket,North,2023-01-16,Yes,Silver,Desktop
+C00197,Customer 00197,Returning,55+,Female,Delhi,Dwarka,North,2024-07-12,Yes,Bronze,Mobile Web
+C00198,Customer 00198,New,45-54,Male,Karnataka,Hubballi,South,2024-11-01,No,Platinum,Desktop
+C00199,Customer 00199,Deal Seeker,18-24,Female,Rajasthan,Kota,North,2025-03-03,No,Bronze,Mobile Web
+C00200,Customer 00200,Returning,45-54,Other/Prefer not to say,Karnataka,Mangaluru,South,2025-03-04,Yes,Gold,Desktop
+C00201,Customer 00201,Returning,18-24,Other/Prefer not to say,Maharashtra,Mumbai,West,2025-01-15,No,Platinum,Mobile Web
+C00202,Customer 00202,Prime Loyalist,25-34,Male,Uttar Pradesh,Noida,North,2026-03-19,Yes,Gold,Mobile App
+C00203,Customer 00203,Returning,25-34,Female,Rajasthan,Jodhpur,North,2022-08-29,No,Silver,Desktop
+C00204,Customer 00204,Prime Loyalist,25-34,Female,Kerala,Kozhikode,South,2025-06-15,Yes,Silver,Mobile App
+C00205,Customer 00205,Returning,35-44,Male,Karnataka,Mangaluru,South,2025-12-12,No,Bronze,Desktop
+C00206,Customer 00206,New,35-44,Other/Prefer not to say,Telangana,Hyderabad,South,2022-05-02,No,Silver,Mobile App
+C00207,Customer 00207,New,45-54,Male,Delhi,Dwarka,North,2025-10-16,Yes,Bronze,Mobile App
+C00208,Customer 00208,High Value,18-24,Male,Kerala,Kozhikode,South,2026-04-24,Yes,Bronze,Desktop
+C00209,Customer 00209,Returning,18-24,Other/Prefer not to say,Telangana,Nizamabad,South,2026-05-05,No,Silver,Mobile Web
+C00210,Customer 00210,Deal Seeker,45-54,Male,Gujarat,Ahmedabad,West,2023-03-10,No,Platinum,Mobile Web
+C00211,Customer 00211,High Value,18-24,Female,Telangana,Nizamabad,South,2023-12-05,Yes,Gold,Mobile App
+C00212,Customer 00212,New,45-54,Female,Rajasthan,Jaipur,North,2022-01-02,No,Silver,Desktop
+C00213,Customer 00213,New,35-44,Male,Delhi,Rohini,North,2025-09-02,No,Bronze,Mobile App
+C00214,Customer 00214,New,25-34,Male,Gujarat,Surat,West,2026-03-27,No,Gold,Desktop
+C00215,Customer 00215,New,55+,Other/Prefer not to say,Maharashtra,Mumbai,West,2023-04-09,No,Bronze,Mobile Web
+C00216,Customer 00216,Deal Seeker,25-34,Male,Karnataka,Bengaluru,South,2024-05-14,No,Platinum,Mobile App
+C00217,Customer 00217,New,35-44,Female,Tamil Nadu,Salem,South,2024-01-23,No,Bronze,Mobile Web
+C00218,Customer 00218,New,45-54,Male,Delhi,Dwarka,North,2022-12-03,No,Silver,Desktop
+C00219,Customer 00219,Prime Loyalist,18-24,Female,Tamil Nadu,Coimbatore,South,2023-03-21,Yes,Silver,Mobile App
+C00220,Customer 00220,Returning,35-44,Other/Prefer not to say,Maharashtra,Nashik,West,2023-05-23,No,Gold,Mobile App
+C00221,Customer 00221,Deal Seeker,35-44,Female,Tamil Nadu,Madurai,South,2025-09-10,No,Gold,Desktop
+C00222,Customer 00222,Deal Seeker,45-54,Male,Kerala,Thiruvananthapuram,South,2023-05-06,Yes,Bronze,Mobile App
+C00223,Customer 00223,High Value,35-44,Male,Tamil Nadu,Salem,South,2022-01-25,Yes,Gold,Mobile App
+C00224,Customer 00224,Returning,18-24,Female,West Bengal,Siliguri,East,2026-04-27,No,Gold,Desktop
+C00225,Customer 00225,Returning,55+,Male,Maharashtra,Mumbai,West,2024-03-26,Yes,Bronze,Desktop
+C00226,Customer 00226,Returning,55+,Female,Uttar Pradesh,Kanpur,North,2025-01-06,No,Silver,Mobile Web
+C00227,Customer 00227,New,55+,Male,Maharashtra,Nagpur,West,2022-11-15,No,Platinum,Mobile Web
+C00228,Customer 00228,Returning,18-24,Female,Kerala,Kochi,South,2023-05-04,No,Platinum,Mobile App
+C00229,Customer 00229,Returning,25-34,Female,West Bengal,Kolkata,East,2026-02-27,No,Bronze,Mobile App
+C00230,Customer 00230,New,35-44,Female,Delhi,New Delhi,North,2026-01-16,No,Silver,Mobile Web
+C00231,Customer 00231,Deal Seeker,45-54,Male,Delhi,Rohini,North,2023-11-18,Yes,Gold,Desktop
+C00232,Customer 00232,Deal Seeker,55+,Male,Maharashtra,Nagpur,West,2024-07-21,No,Bronze,Mobile App
+C00233,Customer 00233,Returning,18-24,Female,Rajasthan,Udaipur,North,2025-03-21,Yes,Bronze,Desktop
+C00234,Customer 00234,New,35-44,Male,Uttar Pradesh,Lucknow,North,2024-08-24,No,Bronze,Mobile App
+C00235,Customer 00235,High Value,25-34,Male,Delhi,New Delhi,North,2024-05-08,No,Gold,Mobile App
+C00236,Customer 00236,Returning,18-24,Female,West Bengal,Durgapur,East,2024-10-25,Yes,Silver,Mobile App
+C00237,Customer 00237,Prime Loyalist,35-44,Male,Uttar Pradesh,Lucknow,North,2023-08-02,Yes,Silver,Mobile App
+C00238,Customer 00238,New,55+,Female,Uttar Pradesh,Kanpur,North,2023-09-15,Yes,Silver,Mobile Web
+C00239,Customer 00239,Prime Loyalist,25-34,Female,Gujarat,Rajkot,West,2025-01-24,No,Gold,Mobile App
+C00240,Customer 00240,Returning,35-44,Female,West Bengal,Kolkata,East,2022-01-20,Yes,Gold,Desktop
+C00241,Customer 00241,New,18-24,Female,West Bengal,Durgapur,East,2024-10-04,No,Bronze,Desktop
+C00242,Customer 00242,New,35-44,Male,Telangana,Hyderabad,South,2024-04-25,Yes,Gold,Desktop
+C00243,Customer 00243,Returning,55+,Female,Maharashtra,Mumbai,West,2025-04-27,No,Silver,Mobile Web
+C00244,Customer 00244,Returning,35-44,Male,Delhi,Dwarka,North,2024-03-15,No,Platinum,Mobile Web
+C00245,Customer 00245,New,18-24,Female,Telangana,Warangal,South,2025-04-12,Yes,Gold,Mobile App
+C00246,Customer 00246,Returning,25-34,Male,Delhi,Saket,North,2026-04-27,No,Silver,Mobile Web
+C00247,Customer 00247,Prime Loyalist,55+,Female,Rajasthan,Jodhpur,North,2023-09-16,Yes,Gold,Mobile App
+C00248,Customer 00248,New,18-24,Other/Prefer not to say,Gujarat,Surat,West,2024-11-17,Yes,Silver,Mobile Web
+C00249,Customer 00249,New,55+,Female,Telangana,Warangal,South,2026-03-13,No,Silver,Mobile App
+C00250,Customer 00250,Deal Seeker,25-34,Female,Rajasthan,Jaipur,North,2026-05-19,Yes,Bronze,Mobile App
+C00251,Customer 00251,Deal Seeker,35-44,Female,West Bengal,Durgapur,East,2025-04-15,No,Bronze,Mobile App
+C00252,Customer 00252,Prime Loyalist,18-24,Female,Maharashtra,Pune,West,2023-11-11,Yes,Bronze,Mobile Web
+C00253,Customer 00253,Prime Loyalist,18-24,Male,Karnataka,Mysuru,South,2024-10-13,Yes,Gold,Desktop
+C00254,Customer 00254,Returning,25-34,Female,West Bengal,Howrah,East,2024-07-02,No,Bronze,Desktop
+C00255,Customer 00255,High Value,18-24,Female,Kerala,Thiruvananthapuram,South,2024-09-08,No,Gold,Mobile Web
+C00256,Customer 00256,Returning,55+,Female,West Bengal,Howrah,East,2023-05-26,No,Gold,Mobile Web
+C00257,Customer 00257,High Value,35-44,Male,Gujarat,Rajkot,West,2024-10-25,No,Platinum,Mobile Web
+C00258,Customer 00258,Returning,35-44,Female,Delhi,New Delhi,North,2026-05-14,Yes,Gold,Mobile Web
+C00259,Customer 00259,Deal Seeker,25-34,Other/Prefer not to say,Uttar Pradesh,Ghaziabad,North,2022-07-25,No,Platinum,Mobile App
+C00260,Customer 00260,Deal Seeker,35-44,Female,Telangana,Hyderabad,South,2024-03-06,No,Silver,Mobile App
+C00261,Customer 00261,Deal Seeker,35-44,Other/Prefer not to say,Tamil Nadu,Madurai,South,2022-02-27,No,Platinum,Desktop
+C00262,Customer 00262,Deal Seeker,35-44,Female,Delhi,Dwarka,North,2025-01-15,No,Platinum,Mobile Web
+C00263,Customer 00263,New,18-24,Male,Karnataka,Bengaluru,South,2024-09-05,No,Bronze,Desktop
+C00264,Customer 00264,Returning,18-24,Female,Tamil Nadu,Coimbatore,South,2023-10-25,Yes,Gold,Mobile App
+C00265,Customer 00265,Deal Seeker,35-44,Other/Prefer not to say,Kerala,Thiruvananthapuram,South,2022-05-29,No,Gold,Desktop
+C00266,Customer 00266,Returning,45-54,Other/Prefer not to say,West Bengal,Kolkata,East,2026-02-08,Yes,Platinum,Mobile Web
+C00267,Customer 00267,Deal Seeker,35-44,Female,Gujarat,Surat,West,2025-06-10,No,Gold,Desktop
+C00268,Customer 00268,Returning,18-24,Other/Prefer not to say,Kerala,Thiruvananthapuram,South,2022-12-30,No,Bronze,Desktop
+C00269,Customer 00269,New,25-34,Other/Prefer not to say,West Bengal,Kolkata,East,2025-06-06,Yes,Gold,Desktop
+C00270,Customer 00270,New,25-34,Other/Prefer not to say,Maharashtra,Nashik,West,2023-10-17,No,Bronze,Mobile App
+C00271,Customer 00271,New,35-44,Female,Gujarat,Rajkot,West,2023-12-19,Yes,Gold,Desktop
+C00272,Customer 00272,Returning,45-54,Male,Karnataka,Bengaluru,South,2024-04-27,No,Platinum,Mobile Web
+C00273,Customer 00273,New,25-34,Female,Uttar Pradesh,Kanpur,North,2025-08-26,No,Gold,Mobile Web
+C00274,Customer 00274,Returning,35-44,Female,Maharashtra,Mumbai,West,2022-06-01,Yes,Platinum,Mobile Web
+C00275,Customer 00275,High Value,55+,Male,Delhi,New Delhi,North,2025-05-01,No,Bronze,Desktop
+C00276,Customer 00276,Prime Loyalist,18-24,Female,Karnataka,Hubballi,South,2022-11-18,Yes,Gold,Mobile Web
+C00277,Customer 00277,Returning,35-44,Other/Prefer not to say,Tamil Nadu,Coimbatore,South,2025-01-11,No,Platinum,Mobile Web
+C00278,Customer 00278,New,25-34,Female,Telangana,Warangal,South,2024-10-02,No,Silver,Mobile Web
+C00279,Customer 00279,New,25-34,Female,Karnataka,Hubballi,South,2024-09-10,No,Silver,Mobile App
+C00280,Customer 00280,High Value,35-44,Male,Tamil Nadu,Coimbatore,South,2022-08-25,No,Silver,Mobile Web
+C00281,Customer 00281,New,35-44,Female,Rajasthan,Jodhpur,North,2024-02-21,No,Bronze,Mobile Web
+C00282,Customer 00282,Returning,18-24,Female,Karnataka,Mangaluru,South,2025-03-01,Yes,Gold,Desktop
+C00283,Customer 00283,Deal Seeker,55+,Female,Maharashtra,Mumbai,West,2026-03-30,No,Silver,Desktop
+C00284,Customer 00284,Deal Seeker,55+,Female,Karnataka,Hubballi,South,2024-08-30,No,Silver,Mobile Web
+C00285,Customer 00285,Returning,55+,Other/Prefer not to say,Telangana,Hyderabad,South,2025-03-15,No,Bronze,Desktop
+C00286,Customer 00286,New,25-34,Female,Kerala,Thiruvananthapuram,South,2022-12-09,No,Bronze,Mobile App
+C00287,Customer 00287,New,25-34,Other/Prefer not to say,Karnataka,Hubballi,South,2025-07-08,No,Bronze,Mobile Web
+C00288,Customer 00288,New,55+,Male,Gujarat,Ahmedabad,West,2023-07-20,No,Silver,Mobile App
+C00289,Customer 00289,New,18-24,Female,Kerala,Thrissur,South,2025-04-08,Yes,Silver,Desktop
+C00290,Customer 00290,Prime Loyalist,45-54,Other/Prefer not to say,Maharashtra,Nagpur,West,2023-06-25,No,Gold,Mobile Web
+C00291,Customer 00291,New,45-54,Female,Kerala,Thrissur,South,2025-05-31,Yes,Bronze,Mobile Web
+C00292,Customer 00292,New,18-24,Male,Gujarat,Surat,West,2024-02-02,No,Bronze,Mobile Web
+C00293,Customer 00293,Prime Loyalist,25-34,Male,Telangana,Nizamabad,South,2023-04-12,No,Gold,Desktop
+C00294,Customer 00294,Returning,45-54,Female,Rajasthan,Jodhpur,North,2023-01-20,No,Silver,Mobile Web
+C00295,Customer 00295,Deal Seeker,55+,Male,Rajasthan,Jodhpur,North,2023-09-30,No,Bronze,Mobile App
+C00296,Customer 00296,New,25-34,Female,Uttar Pradesh,Lucknow,North,2022-04-29,No,Bronze,Mobile Web
+C00297,Customer 00297,Deal Seeker,45-54,Other/Prefer not to say,Karnataka,Mangaluru,South,2024-10-31,Yes,Gold,Mobile App
+C00298,Customer 00298,Returning,55+,Other/Prefer not to say,Karnataka,Mysuru,South,2024-08-29,No,Bronze,Mobile Web
+C00299,Customer 00299,Deal Seeker,35-44,Female,Gujarat,Surat,West,2022-07-05,Yes,Gold,Mobile Web
+C00300,Customer 00300,Prime Loyalist,25-34,Other/Prefer not to say,Karnataka,Mysuru,South,2023-03-30,No,Bronze,Mobile App
+C00301,Customer 00301,Returning,18-24,Male,Telangana,Karimnagar,South,2025-10-29,No,Platinum,Mobile App
+C00302,Customer 00302,Returning,35-44,Male,Delhi,New Delhi,North,2025-12-30,No,Platinum,Mobile Web
+C00303,Customer 00303,Returning,45-54,Other/Prefer not to say,Gujarat,Rajkot,West,2025-07-01,No,Gold,Mobile App
+C00304,Customer 00304,High Value,18-24,Male,Karnataka,Mangaluru,South,2025-11-02,No,Bronze,Mobile App
+C00305,Customer 00305,High Value,35-44,Female,Gujarat,Vadodara,West,2025-12-27,No,Bronze,Mobile App
+C00306,Customer 00306,Prime Loyalist,45-54,Other/Prefer not to say,Uttar Pradesh,Noida,North,2025-05-13,No,Gold,Mobile Web
+C00307,Customer 00307,High Value,45-54,Male,Delhi,New Delhi,North,2024-05-07,No,Bronze,Desktop
+C00308,Customer 00308,Returning,45-54,Other/Prefer not to say,Karnataka,Mysuru,South,2025-07-31,No,Gold,Mobile Web
+C00309,Customer 00309,Prime Loyalist,35-44,Female,Uttar Pradesh,Ghaziabad,North,2023-01-06,No,Gold,Mobile Web
+C00310,Customer 00310,Deal Seeker,35-44,Other/Prefer not to say,Delhi,Rohini,North,2025-10-24,No,Platinum,Mobile App
+C00311,Customer 00311,Returning,35-44,Male,Tamil Nadu,Madurai,South,2023-11-10,No,Silver,Desktop
+C00312,Customer 00312,Prime Loyalist,55+,Other/Prefer not to say,Telangana,Karimnagar,South,2025-04-10,Yes,Gold,Mobile App
+C00313,Customer 00313,Returning,45-54,Female,Rajasthan,Udaipur,North,2023-09-04,No,Silver,Mobile App
+C00314,Customer 00314,Returning,25-34,Male,Delhi,Dwarka,North,2024-07-26,No,Gold,Desktop
+C00315,Customer 00315,Returning,18-24,Female,Delhi,New Delhi,North,2025-07-23,No,Bronze,Mobile Web
+C00316,Customer 00316,Deal Seeker,18-24,Female,Telangana,Warangal,South,2024-09-29,Yes,Gold,Desktop
+C00317,Customer 00317,Returning,55+,Female,West Bengal,Siliguri,East,2022-03-19,No,Silver,Desktop
+C00318,Customer 00318,Prime Loyalist,18-24,Other/Prefer not to say,Gujarat,Ahmedabad,West,2022-02-06,No,Silver,Desktop
+C00319,Customer 00319,Deal Seeker,55+,Other/Prefer not to say,Tamil Nadu,Coimbatore,South,2024-02-25,Yes,Bronze,Mobile Web
+C00320,Customer 00320,Deal Seeker,55+,Other/Prefer not to say,Delhi,New Delhi,North,2026-01-30,Yes,Bronze,Desktop
+C00321,Customer 00321,Prime Loyalist,35-44,Female,Gujarat,Rajkot,West,2024-09-30,No,Bronze,Mobile App
+C00322,Customer 00322,Returning,18-24,Other/Prefer not to say,West Bengal,Kolkata,East,2026-02-12,No,Bronze,Desktop
+C00323,Customer 00323,Returning,35-44,Other/Prefer not to say,Delhi,New Delhi,North,2025-08-04,No,Bronze,Desktop
+C00324,Customer 00324,Deal Seeker,18-24,Male,Karnataka,Bengaluru,South,2025-11-13,No,Bronze,Mobile Web
+C00325,Customer 00325,High Value,18-24,Male,West Bengal,Kolkata,East,2025-11-24,No,Bronze,Mobile Web
+C00326,Customer 00326,High Value,55+,Other/Prefer not to say,Maharashtra,Nagpur,West,2022-08-03,No,Silver,Desktop
+C00327,Customer 00327,New,35-44,Other/Prefer not to say,Maharashtra,Nagpur,West,2023-02-14,Yes,Bronze,Mobile App
+C00328,Customer 00328,Returning,45-54,Male,Gujarat,Rajkot,West,2023-03-02,Yes,Silver,Mobile App
+C00329,Customer 00329,Deal Seeker,45-54,Female,Karnataka,Bengaluru,South,2025-10-02,No,Gold,Mobile App
+C00330,Customer 00330,Deal Seeker,45-54,Male,Uttar Pradesh,Lucknow,North,2023-04-19,Yes,Bronze,Mobile Web
+C00331,Customer 00331,New,35-44,Other/Prefer not to say,Rajasthan,Jaipur,North,2023-08-19,Yes,Bronze,Mobile Web
+C00332,Customer 00332,New,25-34,Male,West Bengal,Kolkata,East,2022-10-11,No,Bronze,Mobile Web
+C00333,Customer 00333,Prime Loyalist,18-24,Male,Rajasthan,Jodhpur,North,2023-01-10,Yes,Gold,Mobile Web
+C00334,Customer 00334,Deal Seeker,25-34,Female,Rajasthan,Jodhpur,North,2024-05-13,No,Silver,Mobile App
+C00335,Customer 00335,New,45-54,Female,Karnataka,Mysuru,South,2025-03-11,No,Silver,Desktop
+C00336,Customer 00336,High Value,25-34,Male,West Bengal,Durgapur,East,2026-01-29,No,Gold,Mobile Web
+C00337,Customer 00337,Returning,55+,Other/Prefer not to say,Maharashtra,Nashik,West,2022-01-26,Yes,Gold,Desktop
+C00338,Customer 00338,Prime Loyalist,55+,Female,Kerala,Thiruvananthapuram,South,2024-12-07,Yes,Bronze,Mobile Web
+C00339,Customer 00339,Returning,55+,Female,Tamil Nadu,Salem,South,2025-02-17,No,Silver,Mobile App
+C00340,Customer 00340,Prime Loyalist,35-44,Female,Delhi,Saket,North,2024-10-03,No,Bronze,Mobile Web
+C00341,Customer 00341,Returning,18-24,Male,Telangana,Hyderabad,South,2023-04-27,No,Silver,Mobile Web
+C00342,Customer 00342,New,18-24,Female,Kerala,Thrissur,South,2024-10-15,No,Bronze,Mobile Web
+C00343,Customer 00343,High Value,55+,Other/Prefer not to say,West Bengal,Kolkata,East,2025-05-22,Yes,Bronze,Mobile Web
+C00344,Customer 00344,High Value,25-34,Male,Uttar Pradesh,Noida,North,2022-04-22,No,Bronze,Mobile Web
+C00345,Customer 00345,Deal Seeker,25-34,Female,Uttar Pradesh,Kanpur,North,2022-07-19,Yes,Silver,Mobile Web
+C00346,Customer 00346,High Value,45-54,Female,Gujarat,Vadodara,West,2022-12-03,Yes,Bronze,Desktop
+C00347,Customer 00347,Returning,25-34,Male,West Bengal,Kolkata,East,2024-03-15,Yes,Bronze,Mobile App
+C00348,Customer 00348,Deal Seeker,55+,Female,Gujarat,Ahmedabad,West,2025-10-08,Yes,Silver,Mobile Web
+C00349,Customer 00349,Prime Loyalist,45-54,Other/Prefer not to say,Rajasthan,Udaipur,North,2025-02-07,Yes,Gold,Mobile Web
+C00350,Customer 00350,Deal Seeker,45-54,Other/Prefer not to say,Uttar Pradesh,Noida,North,2022-08-01,Yes,Gold,Desktop
+C00351,Customer 00351,Returning,25-34,Male,Kerala,Kozhikode,South,2025-11-19,No,Platinum,Mobile Web
+C00352,Customer 00352,Returning,55+,Male,Gujarat,Vadodara,West,2025-12-04,Yes,Silver,Desktop
+C00353,Customer 00353,Deal Seeker,25-34,Other/Prefer not to say,Uttar Pradesh,Ghaziabad,North,2023-02-16,No,Silver,Desktop
+C00354,Customer 00354,Prime Loyalist,55+,Other/Prefer not to say,Telangana,Nizamabad,South,2022-12-31,Yes,Gold,Desktop
+C00355,Customer 00355,Deal Seeker,45-54,Other/Prefer not to say,Gujarat,Ahmedabad,West,2025-09-28,No,Silver,Desktop
+C00356,Customer 00356,Prime Loyalist,18-24,Male,Uttar Pradesh,Ghaziabad,North,2022-08-07,Yes,Bronze,Mobile App
+C00357,Customer 00357,New,35-44,Female,Karnataka,Bengaluru,South,2023-08-10,No,Bronze,Mobile App
+C00358,Customer 00358,Deal Seeker,55+,Other/Prefer not to say,Telangana,Warangal,South,2022-07-29,Yes,Gold,Desktop
+C00359,Customer 00359,Deal Seeker,35-44,Other/Prefer not to say,Uttar Pradesh,Noida,North,2025-11-26,No,Bronze,Desktop
+C00360,Customer 00360,Returning,55+,Female,Karnataka,Hubballi,South,2023-10-03,No,Platinum,Mobile App
+C00361,Customer 00361,High Value,35-44,Other/Prefer not to say,Telangana,Warangal,South,2023-04-07,No,Gold,Desktop
+C00362,Customer 00362,Deal Seeker,18-24,Female,Kerala,Thiruvananthapuram,South,2022-12-30,No,Bronze,Mobile App
+C00363,Customer 00363,Returning,25-34,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2022-09-24,No,Silver,Mobile Web
+C00364,Customer 00364,Returning,55+,Female,Karnataka,Mangaluru,South,2023-10-23,No,Bronze,Desktop
+C00365,Customer 00365,Returning,35-44,Other/Prefer not to say,Kerala,Kozhikode,South,2025-12-20,No,Silver,Mobile App
+C00366,Customer 00366,Deal Seeker,18-24,Male,Delhi,New Delhi,North,2024-04-06,Yes,Silver,Mobile App
+C00367,Customer 00367,Returning,55+,Male,Tamil Nadu,Madurai,South,2025-06-20,Yes,Platinum,Desktop
+C00368,Customer 00368,Deal Seeker,55+,Female,Karnataka,Bengaluru,South,2025-06-10,No,Platinum,Mobile App
+C00369,Customer 00369,Prime Loyalist,35-44,Female,Gujarat,Rajkot,West,2025-01-11,No,Silver,Desktop
+C00370,Customer 00370,Returning,55+,Female,Gujarat,Rajkot,West,2023-10-19,Yes,Gold,Mobile App
+C00371,Customer 00371,High Value,45-54,Female,Delhi,New Delhi,North,2023-03-13,Yes,Silver,Mobile App
+C00372,Customer 00372,High Value,18-24,Male,Uttar Pradesh,Kanpur,North,2022-11-11,No,Gold,Desktop
+C00373,Customer 00373,New,18-24,Other/Prefer not to say,Gujarat,Ahmedabad,West,2025-02-16,Yes,Gold,Mobile App
+C00374,Customer 00374,Returning,45-54,Other/Prefer not to say,Telangana,Karimnagar,South,2022-02-04,No,Silver,Mobile App
+C00375,Customer 00375,High Value,18-24,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2025-04-14,No,Gold,Mobile App
+C00376,Customer 00376,Returning,45-54,Male,Gujarat,Ahmedabad,West,2023-07-31,No,Silver,Mobile Web
+C00377,Customer 00377,New,35-44,Other/Prefer not to say,Karnataka,Hubballi,South,2025-01-22,Yes,Gold,Mobile App
+C00378,Customer 00378,Prime Loyalist,18-24,Female,Telangana,Nizamabad,South,2022-10-17,Yes,Gold,Mobile App
+C00379,Customer 00379,Returning,35-44,Female,Kerala,Thrissur,South,2026-03-13,No,Bronze,Mobile Web
+C00380,Customer 00380,New,18-24,Female,Uttar Pradesh,Noida,North,2023-02-02,Yes,Gold,Desktop
+C00381,Customer 00381,Prime Loyalist,55+,Female,Kerala,Kochi,South,2024-08-02,No,Platinum,Mobile Web
+C00382,Customer 00382,New,35-44,Female,Maharashtra,Nagpur,West,2023-11-09,No,Silver,Desktop
+C00383,Customer 00383,Returning,45-54,Male,Tamil Nadu,Chennai,South,2024-09-22,Yes,Bronze,Desktop
+C00384,Customer 00384,High Value,25-34,Female,Telangana,Warangal,South,2024-05-27,Yes,Bronze,Mobile Web
+C00385,Customer 00385,Deal Seeker,25-34,Other/Prefer not to say,Tamil Nadu,Coimbatore,South,2024-01-07,No,Bronze,Desktop
+C00386,Customer 00386,Returning,18-24,Female,Gujarat,Rajkot,West,2025-02-03,Yes,Bronze,Desktop
+C00387,Customer 00387,Prime Loyalist,25-34,Male,Kerala,Kochi,South,2025-01-08,No,Bronze,Desktop
+C00388,Customer 00388,Prime Loyalist,55+,Male,Maharashtra,Mumbai,West,2025-04-06,No,Silver,Desktop
+C00389,Customer 00389,High Value,25-34,Male,Tamil Nadu,Chennai,South,2024-08-24,No,Platinum,Mobile Web
+C00390,Customer 00390,New,55+,Female,Tamil Nadu,Madurai,South,2024-01-16,No,Bronze,Desktop
+C00391,Customer 00391,Deal Seeker,55+,Other/Prefer not to say,Tamil Nadu,Coimbatore,South,2025-03-05,Yes,Bronze,Mobile App
+C00392,Customer 00392,New,35-44,Female,Rajasthan,Jodhpur,North,2023-06-26,No,Bronze,Mobile App
+C00393,Customer 00393,Returning,35-44,Female,Tamil Nadu,Madurai,South,2022-03-23,No,Gold,Desktop
+C00394,Customer 00394,Deal Seeker,45-54,Other/Prefer not to say,Uttar Pradesh,Ghaziabad,North,2022-12-23,Yes,Silver,Mobile Web
+C00395,Customer 00395,Returning,45-54,Male,Gujarat,Ahmedabad,West,2024-11-23,Yes,Platinum,Mobile Web
+C00396,Customer 00396,Prime Loyalist,25-34,Female,Rajasthan,Kota,North,2024-06-19,Yes,Gold,Mobile App
+C00397,Customer 00397,New,18-24,Other/Prefer not to say,Uttar Pradesh,Ghaziabad,North,2026-01-09,Yes,Silver,Mobile App
+C00398,Customer 00398,Deal Seeker,55+,Female,West Bengal,Durgapur,East,2023-03-08,No,Silver,Desktop
+C00399,Customer 00399,Returning,55+,Female,West Bengal,Kolkata,East,2022-10-03,Yes,Silver,Desktop
+C00400,Customer 00400,New,55+,Other/Prefer not to say,Delhi,New Delhi,North,2024-04-10,No,Silver,Desktop
+C00401,Customer 00401,Prime Loyalist,45-54,Female,Karnataka,Mangaluru,South,2024-08-23,Yes,Silver,Mobile App
+C00402,Customer 00402,Deal Seeker,55+,Male,West Bengal,Howrah,East,2025-09-12,No,Bronze,Mobile App
+C00403,Customer 00403,High Value,18-24,Female,Gujarat,Rajkot,West,2022-09-28,Yes,Silver,Mobile App
+C00404,Customer 00404,Deal Seeker,55+,Female,Uttar Pradesh,Kanpur,North,2025-06-13,No,Bronze,Desktop
+C00405,Customer 00405,New,18-24,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2025-01-09,No,Platinum,Desktop
+C00406,Customer 00406,Returning,45-54,Male,West Bengal,Siliguri,East,2023-04-15,Yes,Silver,Mobile Web
+C00407,Customer 00407,Returning,35-44,Other/Prefer not to say,Kerala,Kochi,South,2022-06-21,Yes,Gold,Desktop
+C00408,Customer 00408,New,55+,Female,West Bengal,Durgapur,East,2025-03-29,No,Gold,Desktop
+C00409,Customer 00409,High Value,18-24,Female,Karnataka,Hubballi,South,2024-01-12,No,Bronze,Mobile Web
+C00410,Customer 00410,Returning,35-44,Other/Prefer not to say,Kerala,Kozhikode,South,2025-06-07,No,Silver,Mobile Web
+C00411,Customer 00411,High Value,55+,Male,Tamil Nadu,Salem,South,2025-02-19,No,Bronze,Mobile Web
+C00412,Customer 00412,Deal Seeker,18-24,Other/Prefer not to say,Telangana,Nizamabad,South,2025-09-12,No,Bronze,Mobile App
+C00413,Customer 00413,New,55+,Other/Prefer not to say,Rajasthan,Udaipur,North,2025-02-01,No,Gold,Desktop
+C00414,Customer 00414,Returning,45-54,Other/Prefer not to say,Karnataka,Mysuru,South,2022-10-25,No,Gold,Mobile Web
+C00415,Customer 00415,Returning,45-54,Male,Maharashtra,Mumbai,West,2026-01-23,Yes,Silver,Desktop
+C00416,Customer 00416,Deal Seeker,45-54,Male,Uttar Pradesh,Ghaziabad,North,2022-12-25,No,Platinum,Mobile App
+C00417,Customer 00417,New,25-34,Other/Prefer not to say,Tamil Nadu,Madurai,South,2025-12-01,No,Silver,Mobile App
+C00418,Customer 00418,Returning,45-54,Male,Karnataka,Mangaluru,South,2023-07-20,Yes,Bronze,Desktop
+C00419,Customer 00419,High Value,18-24,Other/Prefer not to say,West Bengal,Siliguri,East,2022-05-21,No,Gold,Mobile Web
+C00420,Customer 00420,Returning,45-54,Male,Uttar Pradesh,Ghaziabad,North,2023-02-03,No,Bronze,Desktop
+C00421,Customer 00421,New,35-44,Male,Karnataka,Mangaluru,South,2024-10-27,No,Silver,Mobile App
+C00422,Customer 00422,Prime Loyalist,45-54,Male,Uttar Pradesh,Ghaziabad,North,2025-11-22,No,Silver,Desktop
+C00423,Customer 00423,Deal Seeker,55+,Female,Rajasthan,Udaipur,North,2024-08-01,No,Silver,Mobile Web
+C00424,Customer 00424,New,25-34,Male,Maharashtra,Nagpur,West,2025-10-18,No,Platinum,Mobile Web
+C00425,Customer 00425,Deal Seeker,35-44,Female,Gujarat,Ahmedabad,West,2024-03-28,Yes,Bronze,Desktop
+C00426,Customer 00426,Returning,25-34,Male,Delhi,Saket,North,2023-01-10,Yes,Silver,Desktop
+C00427,Customer 00427,Deal Seeker,25-34,Other/Prefer not to say,Tamil Nadu,Coimbatore,South,2023-02-20,No,Bronze,Mobile Web
+C00428,Customer 00428,New,55+,Female,Delhi,New Delhi,North,2024-10-05,Yes,Platinum,Desktop
+C00429,Customer 00429,Returning,35-44,Male,Karnataka,Hubballi,South,2025-03-22,Yes,Gold,Mobile App
+C00430,Customer 00430,Returning,45-54,Male,Uttar Pradesh,Ghaziabad,North,2024-12-12,No,Bronze,Desktop
+C00431,Customer 00431,Returning,55+,Male,Karnataka,Mangaluru,South,2022-09-04,No,Bronze,Mobile Web
+C00432,Customer 00432,Deal Seeker,55+,Male,Karnataka,Bengaluru,South,2024-01-11,Yes,Bronze,Mobile App
+C00433,Customer 00433,Returning,25-34,Male,Uttar Pradesh,Ghaziabad,North,2024-01-20,No,Silver,Mobile Web
+C00434,Customer 00434,Deal Seeker,45-54,Female,Tamil Nadu,Salem,South,2023-07-27,Yes,Gold,Desktop
+C00435,Customer 00435,Deal Seeker,45-54,Male,Delhi,Dwarka,North,2025-02-11,No,Gold,Mobile App
+C00436,Customer 00436,Returning,55+,Other/Prefer not to say,Delhi,Dwarka,North,2022-10-03,Yes,Silver,Desktop
+C00437,Customer 00437,Returning,18-24,Other/Prefer not to say,Gujarat,Rajkot,West,2024-03-26,No,Silver,Mobile App
+C00438,Customer 00438,Deal Seeker,35-44,Male,Karnataka,Mysuru,South,2024-07-10,No,Silver,Mobile Web
+C00439,Customer 00439,Returning,55+,Female,Gujarat,Vadodara,West,2025-10-23,No,Silver,Desktop
+C00440,Customer 00440,Prime Loyalist,45-54,Other/Prefer not to say,Kerala,Thiruvananthapuram,South,2024-11-11,Yes,Bronze,Mobile Web
+C00441,Customer 00441,High Value,35-44,Male,Maharashtra,Nashik,West,2022-12-10,No,Platinum,Desktop
+C00442,Customer 00442,Prime Loyalist,35-44,Male,Kerala,Thrissur,South,2023-04-13,Yes,Bronze,Desktop
+C00443,Customer 00443,High Value,35-44,Other/Prefer not to say,Telangana,Nizamabad,South,2026-05-19,No,Gold,Desktop
+C00444,Customer 00444,Returning,25-34,Other/Prefer not to say,Uttar Pradesh,Kanpur,North,2026-01-30,Yes,Bronze,Mobile Web
+C00445,Customer 00445,New,55+,Female,Maharashtra,Pune,West,2024-08-27,Yes,Bronze,Mobile App
+C00446,Customer 00446,New,35-44,Female,West Bengal,Kolkata,East,2024-03-09,No,Bronze,Mobile App
+C00447,Customer 00447,High Value,18-24,Other/Prefer not to say,Telangana,Karimnagar,South,2022-02-28,Yes,Gold,Mobile Web
+C00448,Customer 00448,Returning,45-54,Female,Gujarat,Rajkot,West,2025-01-28,No,Platinum,Desktop
+C00449,Customer 00449,High Value,45-54,Other/Prefer not to say,Uttar Pradesh,Noida,North,2025-03-01,No,Gold,Desktop
+C00450,Customer 00450,Prime Loyalist,45-54,Male,Uttar Pradesh,Ghaziabad,North,2022-07-03,Yes,Bronze,Mobile Web
+C00451,Customer 00451,New,25-34,Male,West Bengal,Durgapur,East,2026-04-02,Yes,Silver,Mobile Web
+C00452,Customer 00452,Deal Seeker,18-24,Male,Rajasthan,Jaipur,North,2023-09-06,No,Gold,Mobile Web
+C00453,Customer 00453,Deal Seeker,45-54,Male,Kerala,Thiruvananthapuram,South,2025-02-22,No,Bronze,Mobile App
+C00454,Customer 00454,Deal Seeker,25-34,Other/Prefer not to say,Delhi,Saket,North,2025-07-04,Yes,Bronze,Desktop
+C00455,Customer 00455,High Value,18-24,Female,Telangana,Nizamabad,South,2023-01-21,No,Bronze,Mobile App
+C00456,Customer 00456,High Value,45-54,Female,Telangana,Hyderabad,South,2025-06-29,No,Bronze,Mobile Web
+C00457,Customer 00457,New,35-44,Male,Karnataka,Mysuru,South,2022-07-29,No,Bronze,Mobile App
+C00458,Customer 00458,Returning,45-54,Male,Rajasthan,Jaipur,North,2023-12-02,Yes,Silver,Mobile Web
+C00459,Customer 00459,Deal Seeker,25-34,Female,Gujarat,Rajkot,West,2026-03-18,Yes,Bronze,Mobile Web
+C00460,Customer 00460,High Value,45-54,Female,West Bengal,Kolkata,East,2023-05-28,Yes,Gold,Mobile App
+C00461,Customer 00461,Deal Seeker,25-34,Male,Tamil Nadu,Salem,South,2022-03-10,No,Gold,Desktop
+C00462,Customer 00462,Returning,25-34,Other/Prefer not to say,Maharashtra,Pune,West,2023-10-24,No,Bronze,Desktop
+C00463,Customer 00463,Returning,25-34,Female,Karnataka,Bengaluru,South,2022-04-17,No,Bronze,Mobile App
+C00464,Customer 00464,New,25-34,Female,West Bengal,Durgapur,East,2024-03-21,No,Silver,Mobile App
+C00465,Customer 00465,Deal Seeker,25-34,Male,Kerala,Thrissur,South,2023-05-25,Yes,Gold,Mobile App
+C00466,Customer 00466,Prime Loyalist,35-44,Other/Prefer not to say,Kerala,Kozhikode,South,2022-05-03,No,Silver,Mobile App
+C00467,Customer 00467,New,35-44,Male,Uttar Pradesh,Lucknow,North,2025-08-13,Yes,Platinum,Desktop
+C00468,Customer 00468,Deal Seeker,45-54,Other/Prefer not to say,Tamil Nadu,Chennai,South,2022-03-22,Yes,Bronze,Mobile Web
+C00469,Customer 00469,High Value,35-44,Male,Uttar Pradesh,Ghaziabad,North,2025-01-18,No,Silver,Desktop
+C00470,Customer 00470,Prime Loyalist,18-24,Other/Prefer not to say,Rajasthan,Jodhpur,North,2022-11-25,Yes,Gold,Mobile App
+C00471,Customer 00471,Deal Seeker,55+,Male,Rajasthan,Jodhpur,North,2026-05-09,No,Silver,Desktop
+C00472,Customer 00472,High Value,18-24,Other/Prefer not to say,Delhi,New Delhi,North,2023-10-19,Yes,Silver,Desktop
+C00473,Customer 00473,Returning,35-44,Male,West Bengal,Howrah,East,2025-06-09,No,Silver,Mobile Web
+C00474,Customer 00474,New,25-34,Female,Gujarat,Ahmedabad,West,2022-09-23,No,Bronze,Mobile App
+C00475,Customer 00475,New,45-54,Other/Prefer not to say,Maharashtra,Nashik,West,2024-03-06,Yes,Silver,Desktop
+C00476,Customer 00476,New,25-34,Other/Prefer not to say,Kerala,Kozhikode,South,2022-01-27,Yes,Gold,Mobile Web
+C00477,Customer 00477,Deal Seeker,35-44,Other/Prefer not to say,Maharashtra,Nashik,West,2024-05-01,Yes,Silver,Mobile App
+C00478,Customer 00478,Returning,25-34,Other/Prefer not to say,Kerala,Kozhikode,South,2022-06-09,No,Gold,Mobile App
+C00479,Customer 00479,Returning,55+,Other/Prefer not to say,Maharashtra,Pune,West,2023-05-25,Yes,Silver,Mobile App
+C00480,Customer 00480,Deal Seeker,45-54,Other/Prefer not to say,Uttar Pradesh,Kanpur,North,2025-10-13,No,Silver,Desktop
+C00481,Customer 00481,New,25-34,Other/Prefer not to say,West Bengal,Kolkata,East,2023-11-23,Yes,Silver,Desktop
+C00482,Customer 00482,Prime Loyalist,45-54,Other/Prefer not to say,Rajasthan,Jodhpur,North,2024-02-01,Yes,Platinum,Mobile Web
+C00483,Customer 00483,High Value,35-44,Male,Gujarat,Surat,West,2026-03-05,Yes,Gold,Mobile Web
+C00484,Customer 00484,New,55+,Female,Rajasthan,Kota,North,2022-02-03,Yes,Bronze,Mobile Web
+C00485,Customer 00485,Prime Loyalist,35-44,Other/Prefer not to say,Karnataka,Mangaluru,South,2026-04-30,Yes,Bronze,Desktop
+C00486,Customer 00486,New,35-44,Other/Prefer not to say,Uttar Pradesh,Noida,North,2023-06-27,No,Bronze,Mobile App
+C00487,Customer 00487,Deal Seeker,18-24,Other/Prefer not to say,Tamil Nadu,Madurai,South,2023-03-22,Yes,Silver,Mobile Web
+C00488,Customer 00488,Returning,55+,Other/Prefer not to say,Rajasthan,Udaipur,North,2022-07-15,No,Gold,Mobile Web
+C00489,Customer 00489,New,45-54,Male,Karnataka,Hubballi,South,2023-12-14,Yes,Gold,Mobile App
+C00490,Customer 00490,High Value,18-24,Male,Tamil Nadu,Chennai,South,2024-12-09,No,Bronze,Desktop
+C00491,Customer 00491,Returning,45-54,Male,Kerala,Thiruvananthapuram,South,2025-10-11,No,Bronze,Desktop
+C00492,Customer 00492,Returning,35-44,Female,Kerala,Kochi,South,2022-09-28,Yes,Silver,Mobile Web
+C00493,Customer 00493,High Value,25-34,Female,Kerala,Kochi,South,2024-06-08,Yes,Silver,Mobile Web
+C00494,Customer 00494,Returning,55+,Female,Uttar Pradesh,Noida,North,2025-06-15,No,Bronze,Mobile App
+C00495,Customer 00495,Deal Seeker,18-24,Other/Prefer not to say,Maharashtra,Nagpur,West,2022-07-03,Yes,Platinum,Mobile Web
+C00496,Customer 00496,Returning,35-44,Female,West Bengal,Durgapur,East,2022-02-19,Yes,Silver,Mobile Web
+C00497,Customer 00497,High Value,25-34,Other/Prefer not to say,Kerala,Thrissur,South,2023-04-24,No,Platinum,Mobile Web
+C00498,Customer 00498,New,35-44,Female,Delhi,New Delhi,North,2022-10-30,Yes,Platinum,Mobile Web
+C00499,Customer 00499,Returning,25-34,Female,Maharashtra,Nagpur,West,2025-01-06,Yes,Bronze,Desktop
+C00500,Customer 00500,High Value,18-24,Male,Uttar Pradesh,Ghaziabad,North,2025-11-24,No,Platinum,Desktop
+C00501,Customer 00501,Returning,55+,Male,Uttar Pradesh,Lucknow,North,2025-11-27,Yes,Bronze,Mobile App
+C00502,Customer 00502,New,35-44,Female,Rajasthan,Jaipur,North,2025-09-13,No,Gold,Mobile App
+C00503,Customer 00503,Returning,35-44,Male,Telangana,Karimnagar,South,2022-07-23,No,Platinum,Desktop
+C00504,Customer 00504,New,18-24,Female,Uttar Pradesh,Lucknow,North,2025-12-30,No,Silver,Mobile App
+C00505,Customer 00505,Returning,35-44,Male,Uttar Pradesh,Ghaziabad,North,2023-12-12,No,Bronze,Desktop
+C00506,Customer 00506,Prime Loyalist,35-44,Male,Telangana,Warangal,South,2022-05-07,No,Bronze,Mobile App
+C00507,Customer 00507,Returning,18-24,Other/Prefer not to say,Uttar Pradesh,Ghaziabad,North,2022-10-09,Yes,Silver,Mobile Web
+C00508,Customer 00508,Returning,55+,Male,Uttar Pradesh,Noida,North,2023-10-02,No,Silver,Mobile Web
+C00509,Customer 00509,New,25-34,Male,Uttar Pradesh,Noida,North,2023-02-19,Yes,Silver,Desktop
+C00510,Customer 00510,Returning,55+,Female,Uttar Pradesh,Noida,North,2025-09-05,No,Gold,Mobile Web
+C00511,Customer 00511,New,35-44,Male,Maharashtra,Mumbai,West,2022-03-02,No,Bronze,Mobile Web
+C00512,Customer 00512,Deal Seeker,35-44,Female,Telangana,Karimnagar,South,2026-02-21,No,Silver,Mobile App
+C00513,Customer 00513,New,55+,Other/Prefer not to say,Maharashtra,Pune,West,2023-07-01,No,Silver,Desktop
+C00514,Customer 00514,Returning,45-54,Female,Tamil Nadu,Coimbatore,South,2026-05-17,Yes,Bronze,Desktop
+C00515,Customer 00515,Deal Seeker,45-54,Female,Kerala,Thrissur,South,2024-10-03,Yes,Gold,Mobile App
+C00516,Customer 00516,New,45-54,Female,Tamil Nadu,Coimbatore,South,2023-07-07,No,Bronze,Desktop
+C00517,Customer 00517,New,45-54,Other/Prefer not to say,Tamil Nadu,Coimbatore,South,2025-06-17,No,Platinum,Mobile Web
+C00518,Customer 00518,Returning,35-44,Male,Rajasthan,Udaipur,North,2024-02-19,No,Silver,Desktop
+C00519,Customer 00519,Returning,25-34,Other/Prefer not to say,Kerala,Kochi,South,2022-03-28,No,Gold,Desktop
+C00520,Customer 00520,High Value,25-34,Male,West Bengal,Kolkata,East,2022-04-11,No,Silver,Mobile Web
+C00521,Customer 00521,Deal Seeker,55+,Female,West Bengal,Durgapur,East,2023-08-26,Yes,Bronze,Desktop
+C00522,Customer 00522,Returning,18-24,Female,Uttar Pradesh,Noida,North,2024-10-22,No,Bronze,Desktop
+C00523,Customer 00523,Returning,55+,Other/Prefer not to say,Uttar Pradesh,Noida,North,2024-07-18,Yes,Bronze,Mobile App
+C00524,Customer 00524,Returning,18-24,Female,Rajasthan,Jaipur,North,2022-12-02,No,Platinum,Mobile App
+C00525,Customer 00525,New,55+,Female,Rajasthan,Jodhpur,North,2024-11-13,No,Gold,Mobile Web
+C00526,Customer 00526,New,25-34,Female,Uttar Pradesh,Kanpur,North,2025-09-12,Yes,Bronze,Mobile App
+C00527,Customer 00527,Returning,35-44,Other/Prefer not to say,Delhi,New Delhi,North,2024-07-02,Yes,Gold,Mobile App
+C00528,Customer 00528,Prime Loyalist,45-54,Male,Maharashtra,Pune,West,2022-01-26,Yes,Gold,Mobile Web
+C00529,Customer 00529,High Value,45-54,Male,Uttar Pradesh,Lucknow,North,2025-09-12,No,Bronze,Mobile Web
+C00530,Customer 00530,High Value,55+,Other/Prefer not to say,Rajasthan,Jaipur,North,2023-07-24,Yes,Gold,Desktop
+C00531,Customer 00531,New,18-24,Other/Prefer not to say,Tamil Nadu,Chennai,South,2022-10-25,Yes,Bronze,Desktop
+C00532,Customer 00532,Returning,25-34,Other/Prefer not to say,Kerala,Kozhikode,South,2023-01-01,Yes,Bronze,Mobile Web
+C00533,Customer 00533,Prime Loyalist,18-24,Male,Kerala,Thiruvananthapuram,South,2022-03-15,No,Silver,Mobile Web
+C00534,Customer 00534,Deal Seeker,35-44,Male,Gujarat,Rajkot,West,2022-05-13,No,Gold,Mobile App
+C00535,Customer 00535,Returning,55+,Female,Maharashtra,Nagpur,West,2023-03-05,No,Bronze,Mobile App
+C00536,Customer 00536,Returning,35-44,Male,Kerala,Kochi,South,2025-12-18,No,Platinum,Desktop
+C00537,Customer 00537,Returning,55+,Other/Prefer not to say,Gujarat,Vadodara,West,2022-09-23,No,Silver,Mobile Web
+C00538,Customer 00538,Returning,35-44,Female,Uttar Pradesh,Kanpur,North,2025-12-22,Yes,Silver,Mobile App
+C00539,Customer 00539,Returning,55+,Male,Maharashtra,Mumbai,West,2023-03-01,No,Gold,Mobile Web
+C00540,Customer 00540,Returning,25-34,Other/Prefer not to say,Karnataka,Mangaluru,South,2025-08-04,No,Bronze,Mobile Web
+C00541,Customer 00541,Returning,18-24,Other/Prefer not to say,Telangana,Hyderabad,South,2022-01-13,No,Bronze,Mobile Web
+C00542,Customer 00542,Deal Seeker,25-34,Male,Gujarat,Rajkot,West,2022-12-26,No,Bronze,Mobile Web
+C00543,Customer 00543,Deal Seeker,45-54,Other/Prefer not to say,Rajasthan,Kota,North,2025-07-08,No,Silver,Mobile Web
+C00544,Customer 00544,Prime Loyalist,35-44,Other/Prefer not to say,Rajasthan,Kota,North,2025-03-03,Yes,Silver,Desktop
+C00545,Customer 00545,High Value,18-24,Female,Karnataka,Mysuru,South,2023-12-26,Yes,Platinum,Mobile Web
+C00546,Customer 00546,Prime Loyalist,55+,Male,Karnataka,Mangaluru,South,2025-03-15,Yes,Gold,Mobile App
+C00547,Customer 00547,Prime Loyalist,18-24,Male,Kerala,Kochi,South,2023-10-07,No,Gold,Mobile Web
+C00548,Customer 00548,Prime Loyalist,25-34,Other/Prefer not to say,Maharashtra,Nashik,West,2023-09-12,Yes,Gold,Mobile Web
+C00549,Customer 00549,Returning,45-54,Other/Prefer not to say,Delhi,New Delhi,North,2022-07-09,Yes,Bronze,Mobile App
+C00550,Customer 00550,New,35-44,Male,Rajasthan,Udaipur,North,2024-12-08,No,Gold,Mobile App
+C00551,Customer 00551,New,18-24,Female,Maharashtra,Pune,West,2024-12-05,Yes,Silver,Mobile Web
+C00552,Customer 00552,Returning,35-44,Female,Karnataka,Bengaluru,South,2026-04-19,No,Bronze,Desktop
+C00553,Customer 00553,Returning,45-54,Other/Prefer not to say,Telangana,Warangal,South,2023-10-16,Yes,Bronze,Mobile App
+C00554,Customer 00554,New,55+,Female,Telangana,Warangal,South,2025-02-20,Yes,Platinum,Mobile App
+C00555,Customer 00555,High Value,55+,Female,Uttar Pradesh,Ghaziabad,North,2023-08-04,Yes,Platinum,Mobile App
+C00556,Customer 00556,High Value,18-24,Male,Maharashtra,Nagpur,West,2022-09-24,Yes,Silver,Desktop
+C00557,Customer 00557,Returning,55+,Other/Prefer not to say,Karnataka,Bengaluru,South,2025-12-14,Yes,Silver,Desktop
+C00558,Customer 00558,Returning,55+,Female,Rajasthan,Jodhpur,North,2025-10-05,No,Gold,Mobile Web
+C00559,Customer 00559,New,45-54,Male,Kerala,Thiruvananthapuram,South,2022-07-19,No,Gold,Desktop
+C00560,Customer 00560,Returning,35-44,Male,Rajasthan,Kota,North,2025-06-17,Yes,Gold,Mobile Web
+C00561,Customer 00561,Deal Seeker,18-24,Male,Delhi,Rohini,North,2022-03-03,No,Silver,Mobile App
+C00562,Customer 00562,Returning,55+,Female,Gujarat,Rajkot,West,2025-05-22,Yes,Gold,Desktop
+C00563,Customer 00563,Deal Seeker,18-24,Male,Maharashtra,Nashik,West,2025-08-23,No,Bronze,Desktop
+C00564,Customer 00564,High Value,45-54,Male,Rajasthan,Kota,North,2022-11-22,Yes,Bronze,Mobile App
+C00565,Customer 00565,Deal Seeker,55+,Male,Gujarat,Surat,West,2024-06-10,No,Gold,Desktop
+C00566,Customer 00566,Deal Seeker,45-54,Female,Tamil Nadu,Coimbatore,South,2025-03-21,Yes,Platinum,Desktop
+C00567,Customer 00567,Returning,45-54,Female,Kerala,Thrissur,South,2023-09-23,Yes,Silver,Desktop
+C00568,Customer 00568,Returning,25-34,Other/Prefer not to say,Maharashtra,Nashik,West,2023-03-22,No,Bronze,Desktop
+C00569,Customer 00569,Deal Seeker,55+,Male,Karnataka,Mysuru,South,2025-06-14,No,Bronze,Mobile App
+C00570,Customer 00570,Returning,35-44,Female,Tamil Nadu,Madurai,South,2024-06-09,No,Gold,Desktop
+C00571,Customer 00571,Prime Loyalist,18-24,Female,Karnataka,Hubballi,South,2025-01-29,No,Bronze,Desktop
+C00572,Customer 00572,New,55+,Male,Uttar Pradesh,Ghaziabad,North,2024-06-03,Yes,Bronze,Desktop
+C00573,Customer 00573,Returning,45-54,Female,Gujarat,Rajkot,West,2022-12-22,No,Bronze,Mobile App
+C00574,Customer 00574,Prime Loyalist,25-34,Female,Uttar Pradesh,Kanpur,North,2023-08-14,Yes,Silver,Mobile App
+C00575,Customer 00575,New,18-24,Female,Maharashtra,Mumbai,West,2022-10-06,No,Gold,Desktop
+C00576,Customer 00576,Prime Loyalist,25-34,Male,West Bengal,Siliguri,East,2025-06-30,No,Platinum,Desktop
+C00577,Customer 00577,Returning,55+,Male,West Bengal,Siliguri,East,2022-01-16,Yes,Silver,Desktop
+C00578,Customer 00578,Returning,55+,Male,Tamil Nadu,Madurai,South,2022-03-19,No,Silver,Desktop
+C00579,Customer 00579,High Value,55+,Male,Gujarat,Ahmedabad,West,2026-02-04,No,Bronze,Mobile Web
+C00580,Customer 00580,Returning,18-24,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2025-07-15,No,Bronze,Desktop
+C00581,Customer 00581,High Value,45-54,Male,Uttar Pradesh,Ghaziabad,North,2022-01-23,No,Silver,Desktop
+C00582,Customer 00582,Returning,25-34,Female,Rajasthan,Jodhpur,North,2023-08-16,No,Gold,Desktop
+C00583,Customer 00583,Deal Seeker,55+,Female,Kerala,Kozhikode,South,2024-08-27,No,Bronze,Desktop
+C00584,Customer 00584,Deal Seeker,25-34,Other/Prefer not to say,Karnataka,Mangaluru,South,2022-06-18,No,Bronze,Mobile App
+C00585,Customer 00585,New,18-24,Other/Prefer not to say,Telangana,Nizamabad,South,2022-01-30,Yes,Gold,Mobile App
+C00586,Customer 00586,High Value,25-34,Male,Kerala,Thiruvananthapuram,South,2025-12-06,Yes,Bronze,Mobile App
+C00587,Customer 00587,Returning,45-54,Male,Uttar Pradesh,Lucknow,North,2022-11-12,Yes,Bronze,Mobile Web
+C00588,Customer 00588,Deal Seeker,18-24,Other/Prefer not to say,Tamil Nadu,Salem,South,2023-12-08,Yes,Silver,Mobile Web
+C00589,Customer 00589,New,55+,Female,Maharashtra,Mumbai,West,2026-03-09,No,Bronze,Mobile Web
+C00590,Customer 00590,Returning,45-54,Male,West Bengal,Siliguri,East,2023-08-15,No,Silver,Desktop
+C00591,Customer 00591,New,55+,Other/Prefer not to say,Gujarat,Ahmedabad,West,2024-06-03,No,Silver,Mobile Web
+C00592,Customer 00592,Returning,45-54,Other/Prefer not to say,Gujarat,Vadodara,West,2024-03-12,Yes,Gold,Desktop
+C00593,Customer 00593,Returning,55+,Female,Tamil Nadu,Coimbatore,South,2023-10-04,No,Platinum,Desktop
+C00594,Customer 00594,New,35-44,Female,Karnataka,Bengaluru,South,2024-07-02,Yes,Bronze,Desktop
+C00595,Customer 00595,New,25-34,Other/Prefer not to say,Telangana,Nizamabad,South,2025-05-01,Yes,Bronze,Desktop
+C00596,Customer 00596,New,55+,Female,Maharashtra,Mumbai,West,2026-04-14,No,Silver,Mobile App
+C00597,Customer 00597,Returning,35-44,Male,Delhi,Rohini,North,2024-07-17,No,Bronze,Desktop
+C00598,Customer 00598,New,45-54,Male,Gujarat,Vadodara,West,2024-02-23,Yes,Gold,Mobile App
+C00599,Customer 00599,New,55+,Male,Telangana,Nizamabad,South,2023-02-15,Yes,Platinum,Mobile App
+C00600,Customer 00600,New,18-24,Male,Rajasthan,Jaipur,North,2025-08-10,No,Bronze,Desktop
+C00601,Customer 00601,New,45-54,Female,Telangana,Hyderabad,South,2026-05-11,Yes,Gold,Mobile Web
+C00602,Customer 00602,Prime Loyalist,35-44,Male,Delhi,New Delhi,North,2025-12-04,Yes,Bronze,Desktop
+C00603,Customer 00603,Returning,55+,Female,Karnataka,Hubballi,South,2022-05-24,No,Gold,Mobile App
+C00604,Customer 00604,New,35-44,Male,West Bengal,Siliguri,East,2023-11-14,No,Platinum,Mobile App
+C00605,Customer 00605,Returning,35-44,Other/Prefer not to say,Maharashtra,Nagpur,West,2024-07-30,No,Bronze,Mobile App
+C00606,Customer 00606,Prime Loyalist,18-24,Other/Prefer not to say,Delhi,New Delhi,North,2024-03-09,Yes,Bronze,Desktop
+C00607,Customer 00607,New,18-24,Female,Gujarat,Rajkot,West,2022-10-14,No,Gold,Mobile App
+C00608,Customer 00608,Returning,45-54,Other/Prefer not to say,Kerala,Thiruvananthapuram,South,2023-09-23,Yes,Silver,Mobile Web
+C00609,Customer 00609,Returning,18-24,Female,Karnataka,Bengaluru,South,2024-04-10,Yes,Gold,Desktop
+C00610,Customer 00610,Prime Loyalist,55+,Female,Uttar Pradesh,Kanpur,North,2026-02-26,No,Silver,Mobile App
+C00611,Customer 00611,Returning,18-24,Female,Karnataka,Mysuru,South,2025-06-20,Yes,Platinum,Desktop
+C00612,Customer 00612,New,45-54,Other/Prefer not to say,Delhi,New Delhi,North,2022-07-19,Yes,Bronze,Mobile App
+C00613,Customer 00613,Deal Seeker,25-34,Female,Kerala,Kochi,South,2025-06-14,Yes,Silver,Mobile App
+C00614,Customer 00614,Deal Seeker,18-24,Other/Prefer not to say,West Bengal,Durgapur,East,2023-10-27,No,Gold,Desktop
+C00615,Customer 00615,Returning,55+,Female,Uttar Pradesh,Noida,North,2022-04-04,No,Bronze,Mobile Web
+C00616,Customer 00616,Returning,55+,Female,Maharashtra,Mumbai,West,2024-01-28,No,Bronze,Mobile Web
+C00617,Customer 00617,New,25-34,Female,Tamil Nadu,Chennai,South,2024-02-10,No,Silver,Mobile Web
+C00618,Customer 00618,New,35-44,Male,Maharashtra,Mumbai,West,2025-04-30,No,Gold,Desktop
+C00619,Customer 00619,New,25-34,Female,Rajasthan,Udaipur,North,2024-04-23,No,Silver,Desktop
+C00620,Customer 00620,Deal Seeker,35-44,Male,Karnataka,Mysuru,South,2023-09-09,No,Bronze,Mobile App
+C00621,Customer 00621,New,35-44,Other/Prefer not to say,Uttar Pradesh,Noida,North,2025-06-21,No,Platinum,Desktop
+C00622,Customer 00622,Deal Seeker,18-24,Female,Tamil Nadu,Salem,South,2023-02-01,No,Bronze,Desktop
+C00623,Customer 00623,New,35-44,Male,Rajasthan,Kota,North,2025-08-13,No,Bronze,Mobile App
+C00624,Customer 00624,Returning,18-24,Other/Prefer not to say,West Bengal,Durgapur,East,2022-03-30,No,Gold,Mobile App
+C00625,Customer 00625,New,25-34,Other/Prefer not to say,Uttar Pradesh,Noida,North,2022-05-26,Yes,Silver,Mobile Web
+C00626,Customer 00626,Returning,18-24,Male,Kerala,Kozhikode,South,2023-04-17,No,Gold,Mobile App
+C00627,Customer 00627,Deal Seeker,18-24,Male,Maharashtra,Pune,West,2023-03-28,No,Silver,Desktop
+C00628,Customer 00628,Prime Loyalist,25-34,Male,Rajasthan,Jaipur,North,2024-07-20,Yes,Platinum,Mobile Web
+C00629,Customer 00629,Deal Seeker,35-44,Female,Delhi,Saket,North,2023-02-19,No,Platinum,Mobile App
+C00630,Customer 00630,Returning,25-34,Male,Kerala,Kochi,South,2024-05-06,Yes,Silver,Mobile App
+C00631,Customer 00631,Deal Seeker,55+,Other/Prefer not to say,Telangana,Warangal,South,2022-12-15,No,Silver,Mobile App
+C00632,Customer 00632,Prime Loyalist,45-54,Male,Maharashtra,Nashik,West,2025-04-26,Yes,Platinum,Mobile Web
+C00633,Customer 00633,Deal Seeker,25-34,Other/Prefer not to say,Karnataka,Hubballi,South,2025-04-01,Yes,Bronze,Mobile App
+C00634,Customer 00634,Returning,55+,Female,Kerala,Kochi,South,2026-02-11,Yes,Platinum,Mobile Web
+C00635,Customer 00635,Returning,45-54,Female,Uttar Pradesh,Kanpur,North,2024-07-15,No,Gold,Mobile App
+C00636,Customer 00636,Deal Seeker,35-44,Female,Uttar Pradesh,Lucknow,North,2024-01-05,No,Bronze,Desktop
+C00637,Customer 00637,Returning,55+,Female,Maharashtra,Mumbai,West,2025-03-14,Yes,Gold,Mobile Web
+C00638,Customer 00638,Prime Loyalist,45-54,Other/Prefer not to say,Rajasthan,Udaipur,North,2024-01-29,Yes,Gold,Desktop
+C00639,Customer 00639,Returning,45-54,Male,Karnataka,Bengaluru,South,2023-08-31,No,Silver,Desktop
+C00640,Customer 00640,Deal Seeker,18-24,Other/Prefer not to say,Kerala,Thiruvananthapuram,South,2026-02-15,Yes,Gold,Desktop
+C00641,Customer 00641,New,35-44,Female,Gujarat,Ahmedabad,West,2024-01-19,Yes,Silver,Desktop
+C00642,Customer 00642,High Value,25-34,Other/Prefer not to say,Uttar Pradesh,Lucknow,North,2023-11-17,No,Bronze,Mobile App
+C00643,Customer 00643,Deal Seeker,55+,Other/Prefer not to say,Rajasthan,Udaipur,North,2023-07-02,No,Bronze,Mobile Web
+C00644,Customer 00644,New,18-24,Male,Telangana,Hyderabad,South,2024-12-14,Yes,Silver,Desktop
+C00645,Customer 00645,Returning,18-24,Female,Uttar Pradesh,Ghaziabad,North,2025-11-20,Yes,Gold,Mobile Web
+C00646,Customer 00646,Returning,18-24,Female,Maharashtra,Mumbai,West,2022-06-07,Yes,Platinum,Mobile Web
+C00647,Customer 00647,Returning,18-24,Male,Maharashtra,Pune,West,2025-07-08,No,Silver,Mobile Web
+C00648,Customer 00648,Returning,35-44,Female,Uttar Pradesh,Noida,North,2022-02-13,No,Gold,Mobile App
+C00649,Customer 00649,Deal Seeker,35-44,Other/Prefer not to say,Karnataka,Mysuru,South,2025-03-31,No,Bronze,Desktop
+C00650,Customer 00650,High Value,45-54,Male,Gujarat,Rajkot,West,2024-06-30,No,Gold,Desktop
