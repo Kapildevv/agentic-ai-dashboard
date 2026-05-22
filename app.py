@@ -69,7 +69,7 @@ def plotly_base_layout():
 # PREMIUM CSS
 # ─────────────────────────────────────────────────────────────────────────────
 def apply_css():
-    st.markdown(f"""
+    st.html(f"""
     <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
@@ -92,13 +92,15 @@ def apply_css():
         color: var(--text);
     }}
 
+    /* Prevent icon font overriding */
+    .material-symbols-rounded, .material-icons, [class^="st-"] i {{
+        font-family: 'Material Symbols Rounded', 'Material Icons' !important;
+    }}
+
     /* ── Sidebar ─────────────────────────────────── */
     [data-testid="stSidebar"] {{
         background: linear-gradient(180deg, #0d1117 0%, #111827 100%) !important;
         border-right: 1px solid var(--border);
-    }}
-    [data-testid="stSidebar"] * {{
-        font-family: 'Inter', sans-serif !important;
     }}
     .sidebar-brand {{
         text-align: center;
@@ -344,10 +346,10 @@ def apply_css():
         font-family: 'Space Grotesk', sans-serif;
         color: #fff;
     }}
-    div.block-container {{ padding-top: 1rem; padding-bottom: 2rem; }}
+    div.block-container {{ padding-top: 4rem; padding-bottom: 2rem; }}
     hr {{ border-color: var(--border) !important; }}
     </style>
-    """, unsafe_allow_html=True)
+    """)
 
 # ─────────────────────────────────────────────────────────────────────────────
 # DATA LOADING
@@ -411,12 +413,12 @@ def load_data():
 # HELPER COMPONENTS
 # ─────────────────────────────────────────────────────────────────────────────
 def page_header(title, subtitle):
-    st.markdown(f"""
+    st.html(f"""
     <div class="page-header">
         <h1>{title}</h1>
         <p>{subtitle}</p>
     </div>
-    """, unsafe_allow_html=True)
+    """)
 
 def kpi_card(label, value, icon="", delta=None, positive=True, accent=None):
     accent_color = accent or COLORS["orange"]
@@ -426,42 +428,40 @@ def kpi_card(label, value, icon="", delta=None, positive=True, accent=None):
         delta_html = f'<div class="kpi-delta {cls}">{direction} {delta}</div>'
     else:
         delta_html = ""
-    return f"""
-    <div class="kpi-card" style="--accent:{accent_color}">
-        <div class="kpi-icon">{icon}</div>
-        <div class="kpi-label">{label}</div>
-        <div class="kpi-value">{value}</div>
-        {delta_html}
-    </div>
-    """
+    
+    html = f'<div class="kpi-card" style="--accent:{accent_color}">'
+    html += f'<div class="kpi-icon">{icon}</div>'
+    html += f'<div class="kpi-label">{label}</div>'
+    html += f'<div class="kpi-value">{value}</div>'
+    if delta_html:
+        html += delta_html
+    html += '</div>'
+    return html
 
 def render_kpis(cards_html):
-    """
-    Render each KPI card in its own st.markdown() inside a column.
-    A single large HTML block causes Streamlit to escape subsequent cards as raw text.
-    """
     cards = [c for c in cards_html if c and c.strip()]
     if not cards:
         return
     cols = st.columns(len(cards))
     for col, card_html in zip(cols, cards):
         with col:
-            st.markdown(card_html, unsafe_allow_html=True)
+            st.html(card_html)
 
 def insight_card(label, text, value="", accent=None):
     color = accent or COLORS["cyan"]
     val_html = f'<div class="ic-value">{value}</div>' if value else ""
-    return f"""
-    <div class="insight-card" style="--accent:{color}">
-        <div class="ic-label">{label}</div>
-        <div class="ic-text">{text}</div>
-        {val_html}
-    </div>
-    """
+    
+    html = f'<div class="insight-card" style="--accent:{color}">'
+    html += f'<div class="ic-label">{label}</div>'
+    html += f'<div class="ic-text">{text}</div>'
+    if val_html:
+        html += val_html
+    html += '</div>'
+    return html
 
 def render_insights(cards_html):
     """
-    Render each insight card in its own st.markdown() inside a column.
+    Render each insight card in its own st.html() inside a column.
     """
     cards = [c for c in cards_html if c and c.strip()]
     if not cards:
@@ -469,12 +469,12 @@ def render_insights(cards_html):
     cols = st.columns(len(cards))
     for col, card_html in zip(cols, cards):
         with col:
-            st.markdown(card_html, unsafe_allow_html=True)
+            st.html(card_html)
 
 def section(label, title=""):
-    st.markdown(f'<div class="section-label">{label}</div>', unsafe_allow_html=True)
+    st.html(f'<div class="section-label">{label}</div>')
     if title:
-        st.markdown(f'<div class="section-title">{title}</div>', unsafe_allow_html=True)
+        st.html(f'<div class="section-title">{title}</div>')
 
 def fmt_inr(v):
     """Format as Indian currency shorthand."""
@@ -841,7 +841,7 @@ def page_product_analytics(data):
             st.plotly_chart(fig_dm, use_container_width=True)
 
     with tabs[2]:
-        st.markdown("##### 🤖 KMeans Product Segmentation")
+        st.html("##### 🤖 KMeans Product Segmentation")
         st.caption("Products are automatically clustered into 4 strategic segments based on Revenue, Margin, and Units Sold.")
         if len(prod) > 5:
             feats = prod[['Revenue','Margin%','Units']].fillna(0)
@@ -912,7 +912,7 @@ def page_customer_analytics(data):
     tabs = st.tabs(["🤖 Segmentation", "🏆 Top Customers", "📊 Behavior", "🗺️ Regional"])
 
     with tabs[0]:
-        st.markdown("##### 🤖 KMeans Customer Segmentation")
+        st.html("##### 🤖 KMeans Customer Segmentation")
         st.caption("Customers are segmented by Spend, Order Count, AOV, and Recency into 5 strategic groups.")
         feats = cust_ord[['Total_Spend','Orders','AOV','Recency']].fillna(0)
         scaler = StandardScaler()
@@ -1189,7 +1189,7 @@ def page_forecasting(data):
     tabs = st.tabs(["📈 Revenue Forecast", "🚨 Anomaly Detection", "🌱 Growth Opportunities"])
 
     with tabs[0]:
-        st.markdown("##### 📈 90-Day Revenue Forecast (Linear Regression)")
+        st.html("##### 📈 90-Day Revenue Forecast (Linear Regression)")
         st.caption("Historical daily revenue is fitted with a linear trend to project the next 90 days.")
 
         daily = o.groupby(o['Order Date'].dt.date)['Net Sales'].sum().reset_index()
@@ -1243,7 +1243,7 @@ def page_forecasting(data):
             ])
 
     with tabs[1]:
-        st.markdown("##### 🚨 Anomaly Detection (Isolation Forest)")
+        st.html("##### 🚨 Anomaly Detection (Isolation Forest)")
         st.caption("Unusual revenue months are automatically flagged using the Isolation Forest algorithm.")
 
         monthly = o.groupby('YearMonth')['Net Sales'].sum().reset_index().sort_values('YearMonth')
@@ -1269,11 +1269,11 @@ def page_forecasting(data):
             st.plotly_chart(fig_an, use_container_width=True)
 
             if len(anomalies):
-                st.markdown("**🚨 Flagged Anomaly Months:**")
+                st.html("**🚨 Flagged Anomaly Months:**")
                 st.dataframe(anomalies[['YearMonth','Net Sales']].rename(columns={'YearMonth':'Month','Net Sales':'Revenue (₹)'}), use_container_width=True)
 
     with tabs[2]:
-        st.markdown("##### 🌱 Category Growth Opportunities")
+        st.html("##### 🌱 Category Growth Opportunities")
         cat_trend = o.groupby(['YearMonth','Category'])['Net Sales'].sum().reset_index()
         if not cat_trend.empty:
             cat_list = cat_trend['Category'].unique()
@@ -1323,12 +1323,12 @@ def page_data_explorer(data):
 # SHARED FILTER SIDEBAR
 # ─────────────────────────────────────────────────────────────────────────────
 def build_sidebar_filters(o):
-    st.sidebar.markdown("""
+    st.sidebar.html("""
     <div class="sidebar-brand">
         <h1>📦 Amazon BI</h1>
         <p>E-Commerce Analytics Dashboard</p>
     </div>
-    """, unsafe_allow_html=True)
+    """)
 
     pages = {
         "📊 Executive Overview":       page_executive_overview,
