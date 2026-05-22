@@ -1129,7 +1129,7 @@ def page_marketing(data):
     best_ctr  = a.loc[a['CTR'].idxmax(),  'Campaign Name']
     render_insights([
         insight_card("🏆 Best ROAS Campaign",    f"<b>{best_roas}</b> delivers the highest return on ad spend.", accent=COLORS["green"]),
-        insight_card("⚠️ Needs Optimization",    f"<b>{worst_acos}</b> has the highest ACOS — consider pausing or restructuring.", positive=False, accent=COLORS["red"]),
+        insight_card("⚠️ Needs Optimization",    f"<b>{worst_acos}</b> has the highest ACOS — consider pausing or restructuring.", accent=COLORS["red"]),
         insight_card("🖱️ Best CTR Campaign",    f"<b>{best_ctr}</b> drives the most click-throughs from impressions.", accent=COLORS["cyan"]),
     ])
 
