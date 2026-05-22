@@ -1084,7 +1084,7 @@ def page_returns(data):
                                         line=dict(color=COLORS["orange"],width=2), yaxis='y2', mode='lines+markers'))
             fig_rt.update_layout(
                 title="Returns & Refunds Trend Over Time",
-                yaxis=dict(title="Returns"),
+                yaxis_title="Returns",
                 yaxis2=dict(title="Refund Amount (₹)", overlaying='y', side='right'),
                 **plotly_base_layout(), height=380
             )
